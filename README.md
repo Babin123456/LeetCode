@@ -9,13 +9,13 @@
 
 <!-- TYPING ANIMATION -->
 <a href="https://github.com/Babin123456/LeetCode">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=FFA116&center=true&vCenter=true&width=650&height=45&lines=292%2B+Optimized+LeetCode+Solutions+%F0%9F%9A%80;Python+3.13+%26+C%2B%2B17+Implementations+%E2%9C%A8;DP+%E2%80%A2+Graphs+%E2%80%A2+Trees+%E2%80%A2+Bit+Manipulation;Clean%2C+Modular+%26+High-Performance+Code" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=FFA116&center=true&vCenter=true&width=650&height=45&lines=293%2B+Optimized+LeetCode+Solutions+%F0%9F%9A%80;Python+3.13+%26+C%2B%2B17+Implementations+%E2%9C%A8;DP+%E2%80%A2+Graphs+%E2%80%A2+Trees+%E2%80%A2+Bit+Manipulation;Clean%2C+Modular+%26+High-Performance+Code" alt="Typing SVG" />
 </a>
 
 <br /><br />
 
 <!-- SHIELD BADGES -->
-[![LeetCode Solved](https://img.shields.io/badge/LeetCode_Solved-292_Problems-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/)
+[![LeetCode Solved](https://img.shields.io/badge/LeetCode_Solved-293_Problems-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/)
 [![Python](https://img.shields.io/badge/Python-3.13.9-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![C++](https://img.shields.io/badge/C%2B%2B-17-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)](https://isocpp.org/)
 [![Repo Status](https://img.shields.io/badge/Status-Active_Daily_Practice-00C853?style=for-the-badge&logo=githubactions&logoColor=white)](#overview)
@@ -46,7 +46,7 @@ vault_profile = {
     "languages"   : ["Python 3.13.9", "C++17"],
     "standards"   : ["Optimal Time & Space Complexity", "PEP8 Compliant", "Modular"],
     "core_domains": ["Dynamic Programming", "Graph Theory", "Trees", "Game Theory", "Data Structures"],
-    "status"      : "292+ Problems Solved & Actively Growing 🚀"
+    "status"      : "293+ Problems Solved & Actively Growing 🚀"
 }
 
 def solve_challenge():
@@ -69,8 +69,8 @@ def solve_challenge():
 
 | Metric | Details | Badge |
 | :--- | :---: | :---: |
-| 🧩 **Total Solutions** | **292 Problems** | ![Solved](https://img.shields.io/badge/Total_Solved-292-00E676?style=flat-square&logo=leetcode&logoColor=white) |
-| 🐍 **Python Solutions** | **288 Files** | ![Python](https://img.shields.io/badge/Python-288-38BDF8?style=flat-square&logo=python&logoColor=white) |
+| 🧩 **Total Solutions** | **293 Problems** | ![Solved](https://img.shields.io/badge/Total_Solved-293-00E676?style=flat-square&logo=leetcode&logoColor=white) |
+| 🐍 **Python Solutions** | **289 Files** | ![Python](https://img.shields.io/badge/Python-289-38BDF8?style=flat-square&logo=python&logoColor=white) |
 | 💠 **C++ Solutions** | **4 Files** | ![C++](https://img.shields.io/badge/C%2B%2B-4-A78BFA?style=flat-square&logo=c%2B%2B&logoColor=white) |
 | 📈 **Consistency** | **Active & Growing** | ![Streak](https://img.shields.io/badge/Practice-Daily-FF6D00?style=flat-square&logo=target&logoColor=white) |
 
@@ -112,7 +112,7 @@ def solve_challenge():
 ## 📋 Problem Index
 
 <details open>
-<summary><b>📜 Click to Collapse / Expand Full Problem Archive (292 Solved Problems)</b></summary>
+<summary><b>📜 Click to Collapse / Expand Full Problem Archive (293 Solved Problems)</b></summary>
 
 <br />
 
@@ -232,184 +232,185 @@ def solve_challenge():
 | 112 | **2075. Decode the Slanted Ciphertext** | [2075. Decode the Slanted Ciphertext.py](2075.%20Decode%20the%20Slanted%20Ciphertext.py) | `🐍 Python` |
 | 113 | **2076. Process Restricted Friend Requests** | [2076. Process Restricted Friend Requests.py](2076.%20Process%20Restricted%20Friend%20Requests.py) | `🐍 Python` |
 | 114 | **2078. Two Furthest Houses With Different Colors** | [2078. Two Furthest Houses With Different Colors.py](2078.%20Two%20Furthest%20Houses%20With%20Different%20Colors.py) | `🐍 Python` |
-| 115 | **2089. Find Target Indices After Sorting Array** | [2089. Find Target Indices After Sorting Array.py](2089.%20Find%20Target%20Indices%20After%20Sorting%20Array.py) | `🐍 Python` |
-| 116 | **2091. Removing Minimum and Maximum From Array** | [2091. Removing Minimum and Maximum From Array.py](2091.%20Removing%20Minimum%20and%20Maximum%20From%20Array.py) | `🐍 Python` |
-| 117 | **2095. Delete the Middle Node of a Linked List** | [2095. Delete the Middle Node of a Linked List.py](2095.%20Delete%20the%20Middle%20Node%20of%20a%20Linked%20List.py) | `🐍 Python` |
-| 118 | **2097. Valid Arrangement of Pairs** | [2097. Valid Arrangement of Pairs.py](2097.%20Valid%20Arrangement%20of%20Pairs.py) | `🐍 Python` |
-| 119 | **2124. Check if All A's Appears Before All B's** | [2124. Check if All A's Appears Before All B's.py](2124.%20Check%20if%20All%20A%27s%20Appears%20Before%20All%20B%27s.py) | `🐍 Python` |
-| 120 | **2126. Destroying Asteroids** | [2126. Destroying Asteroids.py](2126.%20Destroying%20Asteroids.py) | `🐍 Python` |
-| 121 | **2130. Maximum Twin Sum of a Linked List** | [2130. Maximum Twin Sum of a Linked List.py](2130.%20Maximum%20Twin%20Sum%20of%20a%20Linked%20List.py) | `🐍 Python` |
-| 122 | **2144. Minimum Cost of Buying Candies With Discount** | [2144. Minimum Cost of Buying Candies With Discount.py](2144.%20Minimum%20Cost%20of%20Buying%20Candies%20With%20Discount.py) | `🐍 Python` |
-| 123 | **2161. Partition Array According to Given Pivot** | [2161. Partition Array According to Given Pivot.py](2161.%20Partition%20Array%20According%20to%20Given%20Pivot.py) | `🐍 Python` |
-| 124 | **2169. Count Operations to Obtain Zero** | [2169. Count Operations to Obtain Zero.py](2169.%20Count%20Operations%20to%20Obtain%20Zero.py) | `🐍 Python` |
-| 125 | **2196. Create Binary Tree From Descriptions** | [2196. Create Binary Tree From Descriptions.py](2196.%20Create%20Binary%20Tree%20From%20Descriptions.py) | `🐍 Python` |
-| 126 | **2213. Longest Substring of One Repeating Character** | [2213. Longest Substring of One Repeating Character.py](2213.%20Longest%20Substring%20of%20One%20Repeating%20Character.py) | `🐍 Python` |
-| 127 | **2243. Calculate Digit Sum of a String** | [2243. Calculate Digit Sum of a String.py](2243.%20Calculate%20Digit%20Sum%20of%20a%20String.py) | `🐍 Python` |
-| 128 | **2265. Count Nodes Equal to Average of Subtree** | [2265. Count Nodes Equal to Average of Subtree.py](2265.%20Count%20Nodes%20Equal%20to%20Average%20of%20Subtree.py) | `🐍 Python` |
-| 129 | **2267. Check if There Is a Valid Parentheses String Path** | [2267. Check if There Is a Valid Parentheses String Path.py](2267.%20Check%20if%20There%20Is%20a%20Valid%20Parentheses%20String%20Path.py) | `🐍 Python` |
-| 130 | **2333. Minimum Sum of Squared Difference** | [2333. Minimum Sum of Squared Difference.py](2333.%20Minimum%20Sum%20of%20Squared%20Difference.py) | `🐍 Python` |
-| 131 | **2409. Count Days Spent Together** | [2409. Count Days Spent Together.py](2409.%20Count%20Days%20Spent%20Together.py) | `🐍 Python` |
-| 132 | **2452. Words Within Two Edits of Dictionary** | [2452. Words Within Two Edits of Dictionary.py](2452.%20Words%20Within%20Two%20Edits%20of%20Dictionary.py) | `🐍 Python` |
-| 133 | **2463. Minimum Total Distance Traveled** | [2463. Minimum Total Distance Traveled.py](2463.%20Minimum%20Total%20Distance%20Traveled.py) | `🐍 Python` |
-| 134 | **2472. Maximum Number of Non-overlapping Palindrome Substrings** | [2472. Maximum Number of Non-overlapping Palindrome Substrings.py](2472.%20Maximum%20Number%20of%20Non-overlapping%20Palindrome%20Substrings.py) | `🐍 Python` |
-| 135 | **2492. Minimum Score of a Path Between Two Cities** | [2492. Minimum Score of a Path Between Two Cities.py](2492.%20Minimum%20Score%20of%20a%20Path%20Between%20Two%20Cities.py) | `🐍 Python` |
-| 136 | **2515. Shortest Distance to Target String in a Circular Array** | [2515. Shortest Distance to Target String in a Circular Array.py](2515.%20Shortest%20Distance%20to%20Target%20String%20in%20a%20Circular%20Array.py) | `🐍 Python` |
-| 137 | **2528. Maximize the Minimum Powered City** | [2528. Maximize the Minimum Powered City.py](2528.%20Maximize%20the%20Minimum%20Powered%20City.py) | `🐍 Python` |
-| 138 | **2540. Minimum Common Value** | [2540. Minimum Common Value.py](2540.%20Minimum%20Common%20Value.py) | `🐍 Python` |
-| 139 | **2553. Separate the Digits in an Array** | [2553. Separate the Digits in an Array.py](2553.%20Separate%20the%20Digits%20in%20an%20Array.py) | `🐍 Python` |
-| 140 | **2567. Minimum Score by Changing Two Elements** | [2567. Minimum Score by Changing Two Elements.py](2567.%20Minimum%20Score%20by%20Changing%20Two%20Elements.py) | `🐍 Python` |
-| 141 | **2573. Find the String with LCP** | [2573. Find the String with LCP.py](2573.%20Find%20the%20String%20with%20LCP.py) | `🐍 Python` |
-| 142 | **2574. Left and Right Sum Differences** | [2574. Left and Right Sum Differences.py](2574.%20Left%20and%20Right%20Sum%20Differences.py) | `🐍 Python` |
-| 143 | **2615. Sum of Distances** | [2615. Sum of Distances.py](2615.%20Sum%20of%20Distances.py) | `🐍 Python` |
-| 144 | **2654. Minimum Number of Operations to Make All Array Elements Equal to 1** | [2654. Minimum Number of Operations to Make All Array Elements Equal to 1.py](2654.%20Minimum%20Number%20of%20Operations%20to%20Make%20All%20Array%20Elements%20Equal%20to%201.py) | `🐍 Python` |
-| 145 | **2657. Find the Prefix Common Array of Two Arrays** | [2657. Find the Prefix Common Array of Two Arrays.py](2657.%20Find%20the%20Prefix%20Common%20Array%20of%20Two%20Arrays.py) | `🐍 Python` |
-| 146 | **2685. Count the Number of Complete Components** | [2685. Count the Number of Complete Components.py](2685.%20Count%20the%20Number%20of%20Complete%20Components.py) | `🐍 Python` |
-| 147 | **2747. Count Zero Request Servers** | [2747. Count Zero Request Servers.py](2747.%20Count%20Zero%20Request%20Servers.py) | `🐍 Python` |
-| 148 | **2751. Robot Collisions** | [2751. Robot Collisions.py](2751.%20Robot%20Collisions.py) | `🐍 Python` |
-| 149 | **2770. Maximum Number of Jumps to Reach the Last Index** | [2770. Maximum Number of Jumps to Reach the Last Index.py](2770.%20Maximum%20Number%20of%20Jumps%20to%20Reach%20the%20Last%20Index.py) | `🐍 Python` |
-| 150 | **2778. Sum of Squares of Special Elements** | [2778. Sum of Squares of Special Elements .py](2778.%20Sum%20of%20Squares%20of%20Special%20Elements%20.py) | `🐍 Python` |
-| 151 | **2784. Check if Array is Good** | [2784. Check if Array is Good.py](2784.%20Check%20if%20Array%20is%20Good.py) | `🐍 Python` |
-| 152 | **2812. Find the Safest Path in a Grid** | [2812. Find the Safest Path in a Grid.py](2812.%20Find%20the%20Safest%20Path%20in%20a%20Grid.py) | `🐍 Python` |
-| 153 | **2833. Furthest Point From Origin** | [2833. Furthest Point From Origin.py](2833.%20Furthest%20Point%20From%20Origin.py) | `🐍 Python` |
-| 154 | **2839. Check if Strings Can be Made Equal With Operations I** | [2839. Check if Strings Can be Made Equal With Operations I.py](2839.%20Check%20if%20Strings%20Can%20be%20Made%20Equal%20With%20Operations%20I.py) | `🐍 Python` |
-| 155 | **2840. Check if Strings Can be Made Equal With Operations II** | [2840. Check if Strings Can be Made Equal With Operations II.py](2840.%20Check%20if%20Strings%20Can%20be%20Made%20Equal%20With%20Operations%20II.py) | `🐍 Python` |
-| 156 | **2897. Apply Operations on Array to Maximize Sum of Squares** | [2897. Apply Operations on Array to Maximize Sum of Squares.py](2897.%20Apply%20Operations%20on%20Array%20to%20Maximize%20Sum%20of%20Squares.py) | `🐍 Python` |
-| 157 | **2904. Shortest and Lexicographically Smallest Beautiful String** | [2904. Shortest and Lexicographically Smallest Beautiful String.py](2904.%20Shortest%20and%20Lexicographically%20Smallest%20Beautiful%20String.py) | `🐍 Python` |
-| 158 | **2906. Construct Product Matrix** | [2906. Construct Product Matrix.py](2906.%20Construct%20Product%20Matrix.py) | `🐍 Python` |
-| 159 | **2911. Minimum Changes to Make K Semi-palindromes** | [2911. Minimum Changes to Make K Semi-palindromes.py](2911.%20Minimum%20Changes%20to%20Make%20K%20Semi-palindromes.py) | `🐍 Python` |
-| 160 | **2913. Subarrays Distinct Element Sum of Squares I** | [2913. Subarrays Distinct Element Sum of Squares I.py](2913.%20Subarrays%20Distinct%20Element%20Sum%20of%20Squares%20I.py) | `🐍 Python` |
-| 161 | **2914. Minimum Number of Changes to Make Binary String Beautiful** | [2914. Minimum Number of Changes to Make Binary String Beautiful.py](2914.%20Minimum%20Number%20of%20Changes%20to%20Make%20Binary%20String%20Beautiful.py) | `🐍 Python` |
-| 162 | **2916. Subarrays Distinct Element Sum of Squares II** | [2916. Subarrays Distinct Element Sum of Squares II.py](2916.%20Subarrays%20Distinct%20Element%20Sum%20of%20Squares%20II.py) | `🐍 Python` |
-| 163 | **2946. Matrix Similarity After Cyclic Shifts** | [2946. Matrix Similarity After Cyclic Shifts.py](2946.%20Matrix%20Similarity%20After%20Cyclic%20Shifts.py) | `🐍 Python` |
-| 164 | **2948. Make Lexicographically Smallest Array by Swapping Elements** | [2948. Make Lexicographically Smallest Array by Swapping Elements.py](2948.%20Make%20Lexicographically%20Smallest%20Array%20by%20Swapping%20Elements.py) | `🐍 Python` |
-| 165 | **2958. Length of Longest Subarray With at Most K Frequency** | [2958. Length of Longest Subarray With at Most K Frequency.py](2958.%20Length%20of%20Longest%20Subarray%20With%20at%20Most%20K%20Frequency.py) | `🐍 Python` |
-| 166 | **2996. Smallest Missing Integer Greater Than Sequential Prefix Sum** | [2996. Smallest Missing Integer Greater Than Sequential Prefix Sum.py](2996.%20Smallest%20Missing%20Integer%20Greater%20Than%20Sequential%20Prefix%20Sum.py) | `🐍 Python` |
-| 167 | **3014. Minimum Number of Pushes to Type Word I** | [3014. Minimum Number of Pushes to Type Word I.py](3014.%20Minimum%20Number%20of%20Pushes%20to%20Type%20Word%20I.py) | `🐍 Python` |
-| 168 | **3016. Minimum Number of Pushes to Type Word II** | [3016. Minimum Number of Pushes to Type Word II.py](3016.%20Minimum%20Number%20of%20Pushes%20to%20Type%20Word%20II.py) | `🐍 Python` |
-| 169 | **3020. Find the Maximum Number of Elements in Subset** | [3020. Find the Maximum Number of Elements in Subset.py](3020.%20Find%20the%20Maximum%20Number%20of%20Elements%20in%20Subset.py) | `🐍 Python` |
-| 170 | **3041. Maximize Consecutive Elements in an Array After Modification** | [3041. Maximize Consecutive Elements in an Array After Modification.py](3041.%20Maximize%20Consecutive%20Elements%20in%20an%20Array%20After%20Modification.py) | `🐍 Python` |
-| 171 | **3043. Find the Length of the Longest Common Prefix** | [3043. Find the Length of the Longest Common Prefix.py](3043.%20Find%20the%20Length%20of%20the%20Longest%20Common%20Prefix.py) | `🐍 Python` |
-| 172 | **3069. Distribute Elements Into Two Arrays I** | [3069. Distribute Elements Into Two Arrays I.py](3069.%20Distribute%20Elements%20Into%20Two%20Arrays%20I.py) | `🐍 Python` |
-| 173 | **3070. Count Submatrices with Top-Left Element and Sum Less Than k** | [3070. Count Submatrices with Top-Left Element and Sum Less Than k.py](3070.%20Count%20Submatrices%20with%20Top-Left%20Element%20and%20Sum%20Less%20Than%20k.py) | `🐍 Python` |
-| 174 | **3090. Maximum Length Substring With Two Occurrences** | [3090. Maximum Length Substring With Two Occurrences.py](3090.%20Maximum%20Length%20Substring%20With%20Two%20Occurrences.py) | `🐍 Python` |
-| 175 | **3093. Longest Common Suffix Queries** | [3093. Longest Common Suffix Queries.py](3093.%20Longest%20Common%20Suffix%20Queries.py) | `🐍 Python` |
-| 176 | **3105. Longest Strictly Increasing or Strictly Decreasing Subarray** | [3105. Longest Strictly Increasing or Strictly Decreasing Subarray.py](3105.%20Longest%20Strictly%20Increasing%20or%20Strictly%20Decreasing%20Subarray.py) | `🐍 Python` |
-| 177 | **3116. Kth Smallest Amount With Single Denomination Combination** | [3116. Kth Smallest Amount With Single Denomination Combination.PY](3116.%20Kth%20Smallest%20Amount%20With%20Single%20Denomination%20Combination.PY) | `🐍 Python` |
-| 178 | **3120. Count the Number of Special Characters I** | [3120. Count the Number of Special Characters I.py](3120.%20Count%20the%20Number%20of%20Special%20Characters%20I.py) | `🐍 Python` |
-| 179 | **3121. Count the Number of Special Characters II** | [3121. Count the Number of Special Characters II.py](3121.%20Count%20the%20Number%20of%20Special%20Characters%20II.py) | `🐍 Python` |
-| 180 | **3129. Find All Possible Stable Binary Arrays I** | [3129. Find All Possible Stable Binary Arrays I.py](3129.%20Find%20All%20Possible%20Stable%20Binary%20Arrays%20I.py) | `🐍 Python` |
-| 181 | **3130. Find All Possible Stable Binary Arrays II** | [3130. Find All Possible Stable Binary Arrays II.py](3130.%20Find%20All%20Possible%20Stable%20Binary%20Arrays%20II.py) | `🐍 Python` |
-| 182 | **3161. Block Placement Queries** | [3161. Block Placement Queries.cpp](3161.%20Block%20Placement%20Queries.cpp) | `💠 C++` |
-| 183 | **3212. Count Submatrices With Equal Frequency of X and Y** | [3212. Count Submatrices With Equal Frequency of X and Y.py](3212.%20Count%20Submatrices%20With%20Equal%20Frequency%20of%20X%20and%20Y.py) | `🐍 Python` |
-| 184 | **3225. Maximum Score From Grid Operations** | [3225. Maximum Score From Grid Operations.py](3225.%20Maximum%20Score%20From%20Grid%20Operations.py) | `🐍 Python` |
-| 185 | **3228. Maximum Number of Operations to Move Ones to the End** | [3228. Maximum Number of Operations to Move Ones to the End.py](3228.%20Maximum%20Number%20of%20Operations%20to%20Move%20Ones%20to%20the%20End.py) | `🐍 Python` |
-| 186 | **3286. Find a Safe Walk Through a Grid** | [3286. Find a Safe Walk Through a Grid.py](3286.%20Find%20a%20Safe%20Walk%20Through%20a%20Grid.py) | `🐍 Python` |
-| 187 | **3296. Minimum Number of Seconds to Make Mountain Height Zero** | [3296. Minimum Number of Seconds to Make Mountain Height Zero.py](3296.%20Minimum%20Number%20of%20Seconds%20to%20Make%20Mountain%20Height%20Zero.py) | `🐍 Python` |
-| 188 | **3300. Minimum Element After Replacement With Digit Sum** | [3300. Minimum Element After Replacement With Digit Sum.py](3300.%20Minimum%20Element%20After%20Replacement%20With%20Digit%20Sum.py) | `🐍 Python` |
-| 189 | **3302. Find the Lexicographically Smallest Valid Sequence** | [3302. Find the Lexicographically Smallest Valid Sequence.py](3302.%20Find%20the%20Lexicographically%20Smallest%20Valid%20Sequence.py) | `🐍 Python` |
-| 190 | **3310. Remove Methods From Project** | [3310. Remove Methods From Project.py](3310.%20Remove%20Methods%20From%20Project.py) | `🐍 Python` |
-| 191 | **3312. Sorted GCD Pair Queries** | [3312. Sorted GCD Pair Queries.py](3312.%20Sorted%20GCD%20Pair%20Queries.py) | `🐍 Python` |
-| 192 | **3321. Find X-Sum of All K-Long  Subarrays II** | [3321. Find X-Sum of All K-Long  Subarrays II.py](3321.%20Find%20X-Sum%20of%20All%20K-Long%20%20Subarrays%20II.py) | `🐍 Python` |
-| 193 | **3331. Find Subtree Sizes After Changes** | [3331. Find Subtree Sizes After Changes.py](3331.%20Find%20Subtree%20Sizes%20After%20Changes.py) | `🐍 Python` |
-| 194 | **3336. Find the Number of Subsequences With Equal GCD** | [3336. Find the Number of Subsequences With Equal GCD.py](3336.%20Find%20the%20Number%20of%20Subsequences%20With%20Equal%20GCD.py) | `🐍 Python` |
-| 195 | **3345. Smallest Divisible Digit Product I** | [3345. Smallest Divisible Digit Product I.py](3345.%20Smallest%20Divisible%20Digit%20Product%20I.py) | `🐍 Python` |
-| 196 | **3348. Smallest Divisible Digit Product II** | [3348. Smallest Divisible Digit Product II.py](3348.%20Smallest%20Divisible%20Digit%20Product%20II.py) | `🐍 Python` |
-| 197 | **3360. Stone Removal Game** | [3360. Stone Removal Game.py](3360.%20Stone%20Removal%20Game.py) | `🐍 Python` |
-| 198 | **3364. Minimum Positive Sum Subarray** | [3364. Minimum Positive Sum Subarray .py](3364.%20Minimum%20Positive%20Sum%20Subarray%20.py) | `🐍 Python` |
-| 199 | **3411. Maximum Subarray With Equal Products** | [3411. Maximum Subarray With Equal Products.py](3411.%20Maximum%20Subarray%20With%20Equal%20Products.py) | `🐍 Python` |
-| 200 | **3414. Maximum Score of Non-overlapping Intervals** | [3414. Maximum Score of Non-overlapping Intervals.py](3414.%20Maximum%20Score%20of%20Non-overlapping%20Intervals.py) | `🐍 Python` |
-| 201 | **3418. Maximum Amount of Money Robot Can Earn** | [3418. Maximum Amount of Money Robot Can Earn.py](3418.%20Maximum%20Amount%20of%20Money%20Robot%20Can%20Earn.py) | `🐍 Python` |
-| 202 | **3420. Count Non-Decreasing Subarrays After K Operations** | [3420. Count Non-Decreasing Subarrays After K Operations.py](3420.%20Count%20Non-Decreasing%20Subarrays%20After%20K%20Operations.py) | `🐍 Python` |
-| 203 | **3464. Maximize the Distance Between Points on a Square** | [3464. Maximize the Distance Between Points on a Square.py](3464.%20Maximize%20the%20Distance%20Between%20Points%20on%20a%20Square.py) | `🐍 Python` |
-| 204 | **3471. Find the Largest Almost Missing Integer** | [3471. Find the Largest Almost Missing Integer.py](3471.%20Find%20the%20Largest%20Almost%20Missing%20Integer.py) | `🐍 Python` |
-| 205 | **3474. Lexicographically Smallest Generated String** | [3474. Lexicographically Smallest Generated String.py](3474.%20Lexicographically%20Smallest%20Generated%20String.py) | `🐍 Python` |
-| 206 | **3483. Unique 3-Digit Even Numbers** | [3483. Unique 3-Digit Even Numbers.py](3483.%20Unique%203-Digit%20Even%20Numbers.py) | `🐍 Python` |
-| 207 | **3488. Closest Equal Element Queries** | [3488. Closest Equal Element Queries.py](3488.%20Closest%20Equal%20Element%20Queries.py) | `🐍 Python` |
-| 208 | **3498. Reverse Degree of a String** | [3498. Reverse Degree of a String.py](3498.%20Reverse%20Degree%20of%20a%20String.py) | `🐍 Python` |
-| 209 | **3499. Maximize Active Section with Trade I** | [3499. Maximize Active Section with Trade I.py](3499.%20Maximize%20Active%20Section%20with%20Trade%20I.py) | `🐍 Python` |
-| 210 | **3501. Maximize Active Section with Trade II** | [3501. Maximize Active Section with Trade II.py](3501.%20Maximize%20Active%20Section%20with%20Trade%20II.py) | `🐍 Python` |
-| 211 | **3505. Minimum Operations to Make Elements Within K Subarrays Equal** | [3505. Minimum Operations to Make Elements Within K Subarrays Equal.py](3505.%20Minimum%20Operations%20to%20Make%20Elements%20Within%20K%20Subarrays%20Equal.py) | `🐍 Python` |
-| 212 | **3513. Number of Unique XOR Triplets I** | [3513. Number of Unique XOR Triplets I.py](3513.%20Number%20of%20Unique%20XOR%20Triplets%20I.py) | `🐍 Python` |
-| 213 | **3514. Number of Unique XOR Triplets II** | [3514. Number of Unique XOR Triplets II.py](3514.%20Number%20of%20Unique%20XOR%20Triplets%20II.py) | `🐍 Python` |
-| 214 | **3517. Smallest Palindromic Rearrangement I** | [3517. Smallest Palindromic Rearrangement I.py](3517.%20Smallest%20Palindromic%20Rearrangement%20I.py) | `🐍 Python` |
-| 215 | **3518. Smallest Palindromic Rearrangement II** | [3518. Smallest Palindromic Rearrangement II.py](3518.%20Smallest%20Palindromic%20Rearrangement%20II.py) | `🐍 Python` |
-| 216 | **3524. Find X Value of Array I** | [3524. Find X Value of Array I.py](3524.%20Find%20X%20Value%20of%20Array%20I.py) | `🐍 Python` |
-| 217 | **3525. Find X Value of Array II** | [3525. Find X Value of Array II.py](3525.%20Find%20X%20Value%20of%20Array%20II.py) | `🐍 Python` |
-| 218 | **3532. Path Existence Queries in a Graph I** | [3532. Path Existence Queries in a Graph I.py](3532.%20Path%20Existence%20Queries%20in%20a%20Graph%20I.py) | `🐍 Python` |
-| 219 | **3534. Path Existence Queries in a Graph II** | [3534. Path Existence Queries in a Graph II.py](3534.%20Path%20Existence%20Queries%20in%20a%20Graph%20II.py) | `🐍 Python` |
-| 220 | **3536. Maximum Product of Two Digits** | [3536. Maximum Product of Two Digits.py](3536.%20Maximum%20Product%20of%20Two%20Digits.py) | `🐍 Python` |
-| 221 | **3542. Minimum Operations to Convert All Elements to Zero** | [3542. Minimum Operations to Convert All Elements to Zero.py](3542.%20Minimum%20Operations%20to%20Convert%20All%20Elements%20to%20Zero.py) | `🐍 Python` |
-| 222 | **3546. Equal Sum Grid Partition I** | [3546. Equal Sum Grid Partition I.py](3546.%20Equal%20Sum%20Grid%20Partition%20I.py) | `🐍 Python` |
-| 223 | **3548. Equal Sum Grid Partition II** | [3548. Equal Sum Grid Partition II.py](3548.%20Equal%20Sum%20Grid%20Partition%20II.py) | `🐍 Python` |
-| 224 | **3550. Smallest Index With Digit Sum Equal to Index** | [3550. Smallest Index With Digit Sum Equal to Index.py](3550.%20Smallest%20Index%20With%20Digit%20Sum%20Equal%20to%20Index.py) | `🐍 Python` |
-| 225 | **3551. Minimum Swaps to Sort by Digit Sum** | [3551. Minimum Swaps to Sort by Digit Sum.py](3551.%20Minimum%20Swaps%20to%20Sort%20by%20Digit%20Sum.py) | `🐍 Python` |
-| 226 | **3558. Number of Ways to Assign Edge Weights I** | [3558. Number of Ways to Assign Edge Weights I.py](3558.%20Number%20of%20Ways%20to%20Assign%20Edge%20Weights%20I.py) | `🐍 Python` |
-| 227 | **3559. Number of Ways to Assign Edge Weights II** | [3559. Number of Ways to Assign Edge Weights II.py](3559.%20Number%20of%20Ways%20to%20Assign%20Edge%20Weights%20II.py) | `🐍 Python` |
-| 228 | **3561. Resulting String After Adjacent Removals** | [3561. Resulting String After Adjacent Removals.py](3561.%20Resulting%20String%20After%20Adjacent%20Removals.py) | `🐍 Python` |
-| 229 | **3567. Minimum Absolute Difference in Sliding Submatrix** | [3567. Minimum Absolute Difference in Sliding Submatrix.py](3567.%20Minimum%20Absolute%20Difference%20in%20Sliding%20Submatrix.py) | `🐍 Python` |
-| 230 | **3568. Minimum Moves to Clean the Classroom** | [3568. Minimum Moves to Clean the Classroom.py](3568.%20Minimum%20Moves%20to%20Clean%20the%20Classroom.py) | `🐍 Python` |
-| 231 | **3600. Maximize Spanning Tree Stability with Upgrades** | [3600. Maximize Spanning Tree Stability with Upgrades.py](3600.%20Maximize%20Spanning%20Tree%20Stability%20with%20Upgrades.py) | `🐍 Python` |
-| 232 | **3607. Power Grid Maintenance** | [3607. Power Grid Maintenance.py](3607.%20Power%20Grid%20Maintenance.py) | `🐍 Python` |
-| 233 | **3612. Process String with Special Operations I** | [3612. Process String with Special Operations I.py](3612.%20Process%20String%20with%20Special%20Operations%20I.py) | `🐍 Python` |
-| 234 | **3614. Process String with Special Operations II** | [3614. Process String with Special Operations II.py](3614.%20Process%20String%20with%20Special%20Operations%20II.py) | `🐍 Python` |
-| 235 | **3619. Count Islands With Total Value Divisible by K** | [3619. Count Islands With Total Value Divisible by K.py](3619.%20Count%20Islands%20With%20Total%20Value%20Divisible%20by%20K.py) | `🐍 Python` |
-| 236 | **3620. Network Recovery Pathways** | [3620. Network Recovery Pathways.py](3620.%20Network%20Recovery%20Pathways.py) | `🐍 Python` |
-| 237 | **3622. Check Divisibility by Digit Sum and Product** | [3622. Check Divisibility by Digit Sum and Product.py](3622.%20Check%20Divisibility%20by%20Digit%20Sum%20and%20Product.py) | `🐍 Python` |
-| 238 | **3629. Minimum Jumps to Reach End via Prime Teleportation** | [3629. Minimum Jumps to Reach End via Prime Teleportation.py](3629.%20Minimum%20Jumps%20to%20Reach%20End%20via%20Prime%20Teleportation.py) | `🐍 Python` |
-| 239 | **3633. Earliest Finish Time for Land and Water Rides I** | [3633. Earliest Finish Time for Land and Water Rides I.py](3633.%20Earliest%20Finish%20Time%20for%20Land%20and%20Water%20Rides%20I.py) | `🐍 Python` |
-| 240 | **3635. Earliest Finish Time for Land and Water Rides II** | [3635. Earliest Finish Time for Land and Water Rides II.py](3635.%20Earliest%20Finish%20Time%20for%20Land%20and%20Water%20Rides%20II.py) | `🐍 Python` |
-| 241 | **3643. Flip Square Submatrix Vertically** | [3643. Flip Square Submatrix Vertically.py](3643.%20Flip%20Square%20Submatrix%20Vertically.py) | `🐍 Python` |
-| 242 | **3644. Maximum K to Sort a Permutation** | [3644. Maximum K to Sort a Permutation.py](3644.%20Maximum%20K%20to%20Sort%20a%20Permutation.py) | `🐍 Python` |
-| 243 | **3653. XOR After Range Multiplication Queries I** | [3653. XOR After Range Multiplication Queries I.py](3653.%20XOR%20After%20Range%20Multiplication%20Queries%20I.py) | `🐍 Python` |
-| 244 | **3655. XOR After Range Multiplication Queries II** | [3655. XOR After Range Multiplication Queries II.py](3655.%20XOR%20After%20Range%20Multiplication%20Queries%20II.py) | `🐍 Python` |
-| 245 | **3658. GCD of Odd and Even Sums** | [3658. GCD of Odd and Even Sums.py](3658.%20GCD%20of%20Odd%20and%20Even%20Sums.py) | `🐍 Python` |
-| 246 | **3660. Jump Game IX** | [3660. Jump Game IX.py](3660.%20Jump%20Game%20IX.py) | `🐍 Python` |
-| 247 | **3661. Maximum Walls Destroyed by Robots** | [3661. Maximum Walls Destroyed by Robots.py](3661.%20Maximum%20Walls%20Destroyed%20by%20Robots.py) | `🐍 Python` |
-| 248 | **3665. Twisted Mirror Path Count** | [3665. Twisted Mirror Path Count.py](3665.%20Twisted%20Mirror%20Path%20Count.py) | `🐍 Python` |
-| 249 | **3689. Maximum Total Subarray Value I** | [3689. Maximum Total Subarray Value I.py](3689.%20Maximum%20Total%20Subarray%20Value%20I.py) | `🐍 Python` |
-| 250 | **3691. Maximum Total Subarray Value II** | [3691. Maximum Total Subarray Value II.py](3691.%20Maximum%20Total%20Subarray%20Value%20II.py) | `🐍 Python` |
-| 251 | **3693. Climbing Stairs II** | [3693. Climbing Stairs II.py](3693.%20Climbing%20Stairs%20II.py) | `🐍 Python` |
-| 252 | **3699. Number of ZigZag Arrays I** | [3699. Number of ZigZag Arrays I.py](3699.%20Number%20of%20ZigZag%20Arrays%20I.py) | `🐍 Python` |
-| 253 | **3700. Number of ZigZag Arrays II** | [3700. Number of ZigZag Arrays II.py](3700.%20Number%20of%20ZigZag%20Arrays%20II.py) | `🐍 Python` |
-| 254 | **3702. Longest Subsequence With Non-Zero Bitwise XOR** | [3702. Longest Subsequence With Non-Zero Bitwise XOR.py](3702.%20Longest%20Subsequence%20With%20Non-Zero%20Bitwise%20XOR.py) | `🐍 Python` |
-| 255 | **3718. Smallest Missing Multiple of K** | [3718. Smallest Missing Multiple of K.py](3718.%20Smallest%20Missing%20Multiple%20of%20K.py) | `🐍 Python` |
-| 256 | **3720. Lexicographically Smallest Permutation Greater Than Target** | [3720. Lexicographically Smallest Permutation Greater Than Target.py](3720.%20Lexicographically%20Smallest%20Permutation%20Greater%20Than%20Target.py) | `🐍 Python` |
-| 257 | **3723. Maximize Sum of Squares of Digits** | [3723. Maximize Sum of Squares of Digits.py](3723.%20Maximize%20Sum%20of%20Squares%20of%20Digits.py) | `🐍 Python` |
-| 258 | **3727. Maximum Alternating Sum of Squares** | [3727. Maximum Alternating Sum of Squares.py](3727.%20Maximum%20Alternating%20Sum%20of%20Squares.py) | `🐍 Python` |
-| 259 | **3731. Find Missing Elements** | [3731. Find Missing Elements.py](3731.%20Find%20Missing%20Elements.py) | `🐍 Python` |
-| 260 | **3734. Lexicographically Smallest Palindromic Permutation Greater Than Target** | [3734. Lexicographically Smallest Palindromic Permutation Greater Than Target.py](3734.%20Lexicographically%20Smallest%20Palindromic%20Permutation%20Greater%20Than%20Target.py) | `🐍 Python` |
-| 261 | **3736. Minimum Moves to Equal Array Elements III** | [3736. Minimum Moves to Equal Array Elements III.py](3736.%20Minimum%20Moves%20to%20Equal%20Array%20Elements%20III.py) | `🐍 Python` |
-| 262 | **3737. Count Subarrays With Majority Element I** | [3737. Count Subarrays With Majority Element I.py](3737.%20Count%20Subarrays%20With%20Majority%20Element%20I.py) | `🐍 Python` |
-| 263 | **3739. Count Subarrays With Majority Element II** | [3739. Count Subarrays With Majority Element II.py](3739.%20Count%20Subarrays%20With%20Majority%20Element%20II.py) | `🐍 Python` |
-| 264 | **3740. Minimum Distance Between Three Equal Elements I** | [3740. Minimum Distance Between Three Equal Elements I.py](3740.%20Minimum%20Distance%20Between%20Three%20Equal%20Elements%20I.py) | `🐍 Python` |
-| 265 | **3741. Minimum Distance Between Three Equal Elements II** | [3741. Minimum Distance Between Three Equal Elements II.py](3741.%20Minimum%20Distance%20Between%20Three%20Equal%20Elements%20II.py) | `🐍 Python` |
-| 266 | **3742. Maximum Path Score in a Grid** | [3742. Maximum Path Score in a Grid.py](3742.%20Maximum%20Path%20Score%20in%20a%20Grid.py) | `🐍 Python` |
-| 267 | **3751. Total Waviness of Numbers in Range I** | [3751. Total Waviness of Numbers in Range I.py](3751.%20Total%20Waviness%20of%20Numbers%20in%20Range%20I.py) | `🐍 Python` |
-| 268 | **3753. Total Waviness of Numbers in Range II** | [3753. Total Waviness of Numbers in Range II.py](3753.%20Total%20Waviness%20of%20Numbers%20in%20Range%20II.py) | `🐍 Python` |
-| 269 | **3754. Concatenate Non-Zero Digits and Multiply by Sum I** | [3754. Concatenate Non-Zero Digits and Multiply by Sum I.py](3754.%20Concatenate%20Non-Zero%20Digits%20and%20Multiply%20by%20Sum%20I.py) | `🐍 Python` |
-| 270 | **3756. Concatenate Non-Zero Digits and Multiply by Sum II** | [3756. Concatenate Non-Zero Digits and Multiply by Sum II.py](3756.%20Concatenate%20Non-Zero%20Digits%20and%20Multiply%20by%20Sum%20II.py) | `🐍 Python` |
-| 271 | **3761. Minimum Absolute Distance Between Mirror Pairs** | [3761. Minimum Absolute Distance Between Mirror Pairs.py](3761.%20Minimum%20Absolute%20Distance%20Between%20Mirror%20Pairs.py) | `🐍 Python` |
-| 272 | **3783. Mirror Distance of an Integer** | [3783. Mirror Distance of an Integer.py](3783.%20Mirror%20Distance%20of%20an%20Integer.py) | `🐍 Python` |
-| 273 | **3789. Minimum Cost to Acquire Required Items** | [3789. Minimum Cost to Acquire Required Items.py](3789.%20Minimum%20Cost%20to%20Acquire%20Required%20Items.py) | `🐍 Python` |
-| 274 | **3838. Weighted Word Mapping** | [3838. Weighted Word Mapping.py](3838.%20Weighted%20Word%20Mapping.py) | `🐍 Python` |
-| 275 | **3841. Palindromic Path Queries in a Tree** | [3841. Palindromic Path Queries in a Tree.py](3841.%20Palindromic%20Path%20Queries%20in%20a%20Tree.py) | `🐍 Python` |
-| 276 | **3863. Minimum Operations to Sort a String** | [3863. Minimum Operations to Sort a String.py](3863.%20Minimum%20Operations%20to%20Sort%20a%20String.py) | `🐍 Python` |
-| 277 | **3867. Sum of GCD of Formed Pairs** | [3867. Sum of GCD of Formed Pairs.py](3867.%20Sum%20of%20GCD%20of%20Formed%20Pairs.py) | `🐍 Python` |
-| 278 | **3870. Count Commas in Range** | [3870. Count Commas in Range.py](3870.%20Count%20Commas%20in%20Range.py) | `🐍 Python` |
-| 279 | **3871. Count Commas in Range II** | [3871. Count Commas in Range II.py](3871.%20Count%20Commas%20in%20Range%20II.py) | `🐍 Python` |
-| 280 | **3875. Construct Uniform Parity Array I** | [3875. Construct Uniform Parity Array I.py](3875.%20Construct%20Uniform%20Parity%20Array%20I.py) | `🐍 Python` |
-| 281 | **3876. Construct Uniform Parity Array II** | [3876. Construct Uniform Parity Array II.py](3876.%20Construct%20Uniform%20Parity%20Array%20II.py) | `🐍 Python` |
-| 282 | **3882. Minimum XOR Path in a Grid** | [3882. Minimum XOR Path in a Grid.py](3882.%20Minimum%20XOR%20Path%20in%20a%20Grid.py) | `🐍 Python` |
-| 283 | **3884. First Matching Character From Both Ends** | [3884. First Matching Character From Both Ends.py](3884.%20First%20Matching%20Character%20From%20Both%20Ends.py) | `🐍 Python` |
-| 284 | **3886. Sum of Sortable Integers** | [3886. Sum of Sortable Integers.cpp](3886.%20Sum%20of%20Sortable%20Integers.cpp) | `💠 C++` |
-| 285 | **3903. Smallest Stable Index I** | [3903. Smallest Stable Index I.py](3903.%20Smallest%20Stable%20Index%20I.py) | `🐍 Python` |
-| 286 | **3904. Smallest Stable Index II** | [3904. Smallest Stable Index II.py](3904.%20Smallest%20Stable%20Index%20II.py) | `🐍 Python` |
-| 287 | **3934. Smallest Unique Subarray** | [3934. Smallest Unique Subarray.py](3934.%20Smallest%20Unique%20Subarray.py) | `🐍 Python` |
-| 288 | **3942. Minimum Operations to Sort a Permutation** | [3942. Minimum Operations to Sort a Permutation.py](3942.%20Minimum%20Operations%20to%20Sort%20a%20Permutation.py) | `🐍 Python` |
-| 289 | **3946. Maximum Number of Items From Sale I** | [3946. Maximum Number of Items From Sale I.py](3946.%20Maximum%20Number%20of%20Items%20From%20Sale%20I.py) | `🐍 Python` |
-| 290 | **3947. Maximum Number of Items From Sale II** | [3947. Maximum Number of Items From Sale II.py](3947.%20Maximum%20Number%20of%20Items%20From%20Sale%20II.py) | `🐍 Python` |
-| 291 | **3963. Create Grid With Exactly One Path** | [3963. Create Grid With Exactly One Path.py](3963.%20Create%20Grid%20With%20Exactly%20One%20Path.py) | `🐍 Python` |
-| 292 | **3970. Shortest Path With At Most K Consecutive Identical Characters** | [3970. Shortest Path With At Most K Consecutive Identical Characters.py](3970.%20Shortest%20Path%20With%20At%20Most%20K%20Consecutive%20Identical%20Characters.py) | `🐍 Python` |
+| 115 | **2086. Minimum Number of Food Buckets to Feed the Hamsters** | [2086. Minimum Number of Food Buckets to Feed the Hamsters.py](2086.%20Minimum%20Number%20of%20Food%20Buckets%20to%20Feed%20the%20Hamsters.py) | `🐍 Python` |
+| 116 | **2089. Find Target Indices After Sorting Array** | [2089. Find Target Indices After Sorting Array.py](2089.%20Find%20Target%20Indices%20After%20Sorting%20Array.py) | `🐍 Python` |
+| 117 | **2091. Removing Minimum and Maximum From Array** | [2091. Removing Minimum and Maximum From Array.py](2091.%20Removing%20Minimum%20and%20Maximum%20From%20Array.py) | `🐍 Python` |
+| 118 | **2095. Delete the Middle Node of a Linked List** | [2095. Delete the Middle Node of a Linked List.py](2095.%20Delete%20the%20Middle%20Node%20of%20a%20Linked%20List.py) | `🐍 Python` |
+| 119 | **2097. Valid Arrangement of Pairs** | [2097. Valid Arrangement of Pairs.py](2097.%20Valid%20Arrangement%20of%20Pairs.py) | `🐍 Python` |
+| 120 | **2124. Check if All A's Appears Before All B's** | [2124. Check if All A's Appears Before All B's.py](2124.%20Check%20if%20All%20A%27s%20Appears%20Before%20All%20B%27s.py) | `🐍 Python` |
+| 121 | **2126. Destroying Asteroids** | [2126. Destroying Asteroids.py](2126.%20Destroying%20Asteroids.py) | `🐍 Python` |
+| 122 | **2130. Maximum Twin Sum of a Linked List** | [2130. Maximum Twin Sum of a Linked List.py](2130.%20Maximum%20Twin%20Sum%20of%20a%20Linked%20List.py) | `🐍 Python` |
+| 123 | **2144. Minimum Cost of Buying Candies With Discount** | [2144. Minimum Cost of Buying Candies With Discount.py](2144.%20Minimum%20Cost%20of%20Buying%20Candies%20With%20Discount.py) | `🐍 Python` |
+| 124 | **2161. Partition Array According to Given Pivot** | [2161. Partition Array According to Given Pivot.py](2161.%20Partition%20Array%20According%20to%20Given%20Pivot.py) | `🐍 Python` |
+| 125 | **2169. Count Operations to Obtain Zero** | [2169. Count Operations to Obtain Zero.py](2169.%20Count%20Operations%20to%20Obtain%20Zero.py) | `🐍 Python` |
+| 126 | **2196. Create Binary Tree From Descriptions** | [2196. Create Binary Tree From Descriptions.py](2196.%20Create%20Binary%20Tree%20From%20Descriptions.py) | `🐍 Python` |
+| 127 | **2213. Longest Substring of One Repeating Character** | [2213. Longest Substring of One Repeating Character.py](2213.%20Longest%20Substring%20of%20One%20Repeating%20Character.py) | `🐍 Python` |
+| 128 | **2243. Calculate Digit Sum of a String** | [2243. Calculate Digit Sum of a String.py](2243.%20Calculate%20Digit%20Sum%20of%20a%20String.py) | `🐍 Python` |
+| 129 | **2265. Count Nodes Equal to Average of Subtree** | [2265. Count Nodes Equal to Average of Subtree.py](2265.%20Count%20Nodes%20Equal%20to%20Average%20of%20Subtree.py) | `🐍 Python` |
+| 130 | **2267. Check if There Is a Valid Parentheses String Path** | [2267. Check if There Is a Valid Parentheses String Path.py](2267.%20Check%20if%20There%20Is%20a%20Valid%20Parentheses%20String%20Path.py) | `🐍 Python` |
+| 131 | **2333. Minimum Sum of Squared Difference** | [2333. Minimum Sum of Squared Difference.py](2333.%20Minimum%20Sum%20of%20Squared%20Difference.py) | `🐍 Python` |
+| 132 | **2409. Count Days Spent Together** | [2409. Count Days Spent Together.py](2409.%20Count%20Days%20Spent%20Together.py) | `🐍 Python` |
+| 133 | **2452. Words Within Two Edits of Dictionary** | [2452. Words Within Two Edits of Dictionary.py](2452.%20Words%20Within%20Two%20Edits%20of%20Dictionary.py) | `🐍 Python` |
+| 134 | **2463. Minimum Total Distance Traveled** | [2463. Minimum Total Distance Traveled.py](2463.%20Minimum%20Total%20Distance%20Traveled.py) | `🐍 Python` |
+| 135 | **2472. Maximum Number of Non-overlapping Palindrome Substrings** | [2472. Maximum Number of Non-overlapping Palindrome Substrings.py](2472.%20Maximum%20Number%20of%20Non-overlapping%20Palindrome%20Substrings.py) | `🐍 Python` |
+| 136 | **2492. Minimum Score of a Path Between Two Cities** | [2492. Minimum Score of a Path Between Two Cities.py](2492.%20Minimum%20Score%20of%20a%20Path%20Between%20Two%20Cities.py) | `🐍 Python` |
+| 137 | **2515. Shortest Distance to Target String in a Circular Array** | [2515. Shortest Distance to Target String in a Circular Array.py](2515.%20Shortest%20Distance%20to%20Target%20String%20in%20a%20Circular%20Array.py) | `🐍 Python` |
+| 138 | **2528. Maximize the Minimum Powered City** | [2528. Maximize the Minimum Powered City.py](2528.%20Maximize%20the%20Minimum%20Powered%20City.py) | `🐍 Python` |
+| 139 | **2540. Minimum Common Value** | [2540. Minimum Common Value.py](2540.%20Minimum%20Common%20Value.py) | `🐍 Python` |
+| 140 | **2553. Separate the Digits in an Array** | [2553. Separate the Digits in an Array.py](2553.%20Separate%20the%20Digits%20in%20an%20Array.py) | `🐍 Python` |
+| 141 | **2567. Minimum Score by Changing Two Elements** | [2567. Minimum Score by Changing Two Elements.py](2567.%20Minimum%20Score%20by%20Changing%20Two%20Elements.py) | `🐍 Python` |
+| 142 | **2573. Find the String with LCP** | [2573. Find the String with LCP.py](2573.%20Find%20the%20String%20with%20LCP.py) | `🐍 Python` |
+| 143 | **2574. Left and Right Sum Differences** | [2574. Left and Right Sum Differences.py](2574.%20Left%20and%20Right%20Sum%20Differences.py) | `🐍 Python` |
+| 144 | **2615. Sum of Distances** | [2615. Sum of Distances.py](2615.%20Sum%20of%20Distances.py) | `🐍 Python` |
+| 145 | **2654. Minimum Number of Operations to Make All Array Elements Equal to 1** | [2654. Minimum Number of Operations to Make All Array Elements Equal to 1.py](2654.%20Minimum%20Number%20of%20Operations%20to%20Make%20All%20Array%20Elements%20Equal%20to%201.py) | `🐍 Python` |
+| 146 | **2657. Find the Prefix Common Array of Two Arrays** | [2657. Find the Prefix Common Array of Two Arrays.py](2657.%20Find%20the%20Prefix%20Common%20Array%20of%20Two%20Arrays.py) | `🐍 Python` |
+| 147 | **2685. Count the Number of Complete Components** | [2685. Count the Number of Complete Components.py](2685.%20Count%20the%20Number%20of%20Complete%20Components.py) | `🐍 Python` |
+| 148 | **2747. Count Zero Request Servers** | [2747. Count Zero Request Servers.py](2747.%20Count%20Zero%20Request%20Servers.py) | `🐍 Python` |
+| 149 | **2751. Robot Collisions** | [2751. Robot Collisions.py](2751.%20Robot%20Collisions.py) | `🐍 Python` |
+| 150 | **2770. Maximum Number of Jumps to Reach the Last Index** | [2770. Maximum Number of Jumps to Reach the Last Index.py](2770.%20Maximum%20Number%20of%20Jumps%20to%20Reach%20the%20Last%20Index.py) | `🐍 Python` |
+| 151 | **2778. Sum of Squares of Special Elements** | [2778. Sum of Squares of Special Elements .py](2778.%20Sum%20of%20Squares%20of%20Special%20Elements%20.py) | `🐍 Python` |
+| 152 | **2784. Check if Array is Good** | [2784. Check if Array is Good.py](2784.%20Check%20if%20Array%20is%20Good.py) | `🐍 Python` |
+| 153 | **2812. Find the Safest Path in a Grid** | [2812. Find the Safest Path in a Grid.py](2812.%20Find%20the%20Safest%20Path%20in%20a%20Grid.py) | `🐍 Python` |
+| 154 | **2833. Furthest Point From Origin** | [2833. Furthest Point From Origin.py](2833.%20Furthest%20Point%20From%20Origin.py) | `🐍 Python` |
+| 155 | **2839. Check if Strings Can be Made Equal With Operations I** | [2839. Check if Strings Can be Made Equal With Operations I.py](2839.%20Check%20if%20Strings%20Can%20be%20Made%20Equal%20With%20Operations%20I.py) | `🐍 Python` |
+| 156 | **2840. Check if Strings Can be Made Equal With Operations II** | [2840. Check if Strings Can be Made Equal With Operations II.py](2840.%20Check%20if%20Strings%20Can%20be%20Made%20Equal%20With%20Operations%20II.py) | `🐍 Python` |
+| 157 | **2897. Apply Operations on Array to Maximize Sum of Squares** | [2897. Apply Operations on Array to Maximize Sum of Squares.py](2897.%20Apply%20Operations%20on%20Array%20to%20Maximize%20Sum%20of%20Squares.py) | `🐍 Python` |
+| 158 | **2904. Shortest and Lexicographically Smallest Beautiful String** | [2904. Shortest and Lexicographically Smallest Beautiful String.py](2904.%20Shortest%20and%20Lexicographically%20Smallest%20Beautiful%20String.py) | `🐍 Python` |
+| 159 | **2906. Construct Product Matrix** | [2906. Construct Product Matrix.py](2906.%20Construct%20Product%20Matrix.py) | `🐍 Python` |
+| 160 | **2911. Minimum Changes to Make K Semi-palindromes** | [2911. Minimum Changes to Make K Semi-palindromes.py](2911.%20Minimum%20Changes%20to%20Make%20K%20Semi-palindromes.py) | `🐍 Python` |
+| 161 | **2913. Subarrays Distinct Element Sum of Squares I** | [2913. Subarrays Distinct Element Sum of Squares I.py](2913.%20Subarrays%20Distinct%20Element%20Sum%20of%20Squares%20I.py) | `🐍 Python` |
+| 162 | **2914. Minimum Number of Changes to Make Binary String Beautiful** | [2914. Minimum Number of Changes to Make Binary String Beautiful.py](2914.%20Minimum%20Number%20of%20Changes%20to%20Make%20Binary%20String%20Beautiful.py) | `🐍 Python` |
+| 163 | **2916. Subarrays Distinct Element Sum of Squares II** | [2916. Subarrays Distinct Element Sum of Squares II.py](2916.%20Subarrays%20Distinct%20Element%20Sum%20of%20Squares%20II.py) | `🐍 Python` |
+| 164 | **2946. Matrix Similarity After Cyclic Shifts** | [2946. Matrix Similarity After Cyclic Shifts.py](2946.%20Matrix%20Similarity%20After%20Cyclic%20Shifts.py) | `🐍 Python` |
+| 165 | **2948. Make Lexicographically Smallest Array by Swapping Elements** | [2948. Make Lexicographically Smallest Array by Swapping Elements.py](2948.%20Make%20Lexicographically%20Smallest%20Array%20by%20Swapping%20Elements.py) | `🐍 Python` |
+| 166 | **2958. Length of Longest Subarray With at Most K Frequency** | [2958. Length of Longest Subarray With at Most K Frequency.py](2958.%20Length%20of%20Longest%20Subarray%20With%20at%20Most%20K%20Frequency.py) | `🐍 Python` |
+| 167 | **2996. Smallest Missing Integer Greater Than Sequential Prefix Sum** | [2996. Smallest Missing Integer Greater Than Sequential Prefix Sum.py](2996.%20Smallest%20Missing%20Integer%20Greater%20Than%20Sequential%20Prefix%20Sum.py) | `🐍 Python` |
+| 168 | **3014. Minimum Number of Pushes to Type Word I** | [3014. Minimum Number of Pushes to Type Word I.py](3014.%20Minimum%20Number%20of%20Pushes%20to%20Type%20Word%20I.py) | `🐍 Python` |
+| 169 | **3016. Minimum Number of Pushes to Type Word II** | [3016. Minimum Number of Pushes to Type Word II.py](3016.%20Minimum%20Number%20of%20Pushes%20to%20Type%20Word%20II.py) | `🐍 Python` |
+| 170 | **3020. Find the Maximum Number of Elements in Subset** | [3020. Find the Maximum Number of Elements in Subset.py](3020.%20Find%20the%20Maximum%20Number%20of%20Elements%20in%20Subset.py) | `🐍 Python` |
+| 171 | **3041. Maximize Consecutive Elements in an Array After Modification** | [3041. Maximize Consecutive Elements in an Array After Modification.py](3041.%20Maximize%20Consecutive%20Elements%20in%20an%20Array%20After%20Modification.py) | `🐍 Python` |
+| 172 | **3043. Find the Length of the Longest Common Prefix** | [3043. Find the Length of the Longest Common Prefix.py](3043.%20Find%20the%20Length%20of%20the%20Longest%20Common%20Prefix.py) | `🐍 Python` |
+| 173 | **3069. Distribute Elements Into Two Arrays I** | [3069. Distribute Elements Into Two Arrays I.py](3069.%20Distribute%20Elements%20Into%20Two%20Arrays%20I.py) | `🐍 Python` |
+| 174 | **3070. Count Submatrices with Top-Left Element and Sum Less Than k** | [3070. Count Submatrices with Top-Left Element and Sum Less Than k.py](3070.%20Count%20Submatrices%20with%20Top-Left%20Element%20and%20Sum%20Less%20Than%20k.py) | `🐍 Python` |
+| 175 | **3090. Maximum Length Substring With Two Occurrences** | [3090. Maximum Length Substring With Two Occurrences.py](3090.%20Maximum%20Length%20Substring%20With%20Two%20Occurrences.py) | `🐍 Python` |
+| 176 | **3093. Longest Common Suffix Queries** | [3093. Longest Common Suffix Queries.py](3093.%20Longest%20Common%20Suffix%20Queries.py) | `🐍 Python` |
+| 177 | **3105. Longest Strictly Increasing or Strictly Decreasing Subarray** | [3105. Longest Strictly Increasing or Strictly Decreasing Subarray.py](3105.%20Longest%20Strictly%20Increasing%20or%20Strictly%20Decreasing%20Subarray.py) | `🐍 Python` |
+| 178 | **3116. Kth Smallest Amount With Single Denomination Combination** | [3116. Kth Smallest Amount With Single Denomination Combination.PY](3116.%20Kth%20Smallest%20Amount%20With%20Single%20Denomination%20Combination.PY) | `🐍 Python` |
+| 179 | **3120. Count the Number of Special Characters I** | [3120. Count the Number of Special Characters I.py](3120.%20Count%20the%20Number%20of%20Special%20Characters%20I.py) | `🐍 Python` |
+| 180 | **3121. Count the Number of Special Characters II** | [3121. Count the Number of Special Characters II.py](3121.%20Count%20the%20Number%20of%20Special%20Characters%20II.py) | `🐍 Python` |
+| 181 | **3129. Find All Possible Stable Binary Arrays I** | [3129. Find All Possible Stable Binary Arrays I.py](3129.%20Find%20All%20Possible%20Stable%20Binary%20Arrays%20I.py) | `🐍 Python` |
+| 182 | **3130. Find All Possible Stable Binary Arrays II** | [3130. Find All Possible Stable Binary Arrays II.py](3130.%20Find%20All%20Possible%20Stable%20Binary%20Arrays%20II.py) | `🐍 Python` |
+| 183 | **3161. Block Placement Queries** | [3161. Block Placement Queries.cpp](3161.%20Block%20Placement%20Queries.cpp) | `💠 C++` |
+| 184 | **3212. Count Submatrices With Equal Frequency of X and Y** | [3212. Count Submatrices With Equal Frequency of X and Y.py](3212.%20Count%20Submatrices%20With%20Equal%20Frequency%20of%20X%20and%20Y.py) | `🐍 Python` |
+| 185 | **3225. Maximum Score From Grid Operations** | [3225. Maximum Score From Grid Operations.py](3225.%20Maximum%20Score%20From%20Grid%20Operations.py) | `🐍 Python` |
+| 186 | **3228. Maximum Number of Operations to Move Ones to the End** | [3228. Maximum Number of Operations to Move Ones to the End.py](3228.%20Maximum%20Number%20of%20Operations%20to%20Move%20Ones%20to%20the%20End.py) | `🐍 Python` |
+| 187 | **3286. Find a Safe Walk Through a Grid** | [3286. Find a Safe Walk Through a Grid.py](3286.%20Find%20a%20Safe%20Walk%20Through%20a%20Grid.py) | `🐍 Python` |
+| 188 | **3296. Minimum Number of Seconds to Make Mountain Height Zero** | [3296. Minimum Number of Seconds to Make Mountain Height Zero.py](3296.%20Minimum%20Number%20of%20Seconds%20to%20Make%20Mountain%20Height%20Zero.py) | `🐍 Python` |
+| 189 | **3300. Minimum Element After Replacement With Digit Sum** | [3300. Minimum Element After Replacement With Digit Sum.py](3300.%20Minimum%20Element%20After%20Replacement%20With%20Digit%20Sum.py) | `🐍 Python` |
+| 190 | **3302. Find the Lexicographically Smallest Valid Sequence** | [3302. Find the Lexicographically Smallest Valid Sequence.py](3302.%20Find%20the%20Lexicographically%20Smallest%20Valid%20Sequence.py) | `🐍 Python` |
+| 191 | **3310. Remove Methods From Project** | [3310. Remove Methods From Project.py](3310.%20Remove%20Methods%20From%20Project.py) | `🐍 Python` |
+| 192 | **3312. Sorted GCD Pair Queries** | [3312. Sorted GCD Pair Queries.py](3312.%20Sorted%20GCD%20Pair%20Queries.py) | `🐍 Python` |
+| 193 | **3321. Find X-Sum of All K-Long  Subarrays II** | [3321. Find X-Sum of All K-Long  Subarrays II.py](3321.%20Find%20X-Sum%20of%20All%20K-Long%20%20Subarrays%20II.py) | `🐍 Python` |
+| 194 | **3331. Find Subtree Sizes After Changes** | [3331. Find Subtree Sizes After Changes.py](3331.%20Find%20Subtree%20Sizes%20After%20Changes.py) | `🐍 Python` |
+| 195 | **3336. Find the Number of Subsequences With Equal GCD** | [3336. Find the Number of Subsequences With Equal GCD.py](3336.%20Find%20the%20Number%20of%20Subsequences%20With%20Equal%20GCD.py) | `🐍 Python` |
+| 196 | **3345. Smallest Divisible Digit Product I** | [3345. Smallest Divisible Digit Product I.py](3345.%20Smallest%20Divisible%20Digit%20Product%20I.py) | `🐍 Python` |
+| 197 | **3348. Smallest Divisible Digit Product II** | [3348. Smallest Divisible Digit Product II.py](3348.%20Smallest%20Divisible%20Digit%20Product%20II.py) | `🐍 Python` |
+| 198 | **3360. Stone Removal Game** | [3360. Stone Removal Game.py](3360.%20Stone%20Removal%20Game.py) | `🐍 Python` |
+| 199 | **3364. Minimum Positive Sum Subarray** | [3364. Minimum Positive Sum Subarray .py](3364.%20Minimum%20Positive%20Sum%20Subarray%20.py) | `🐍 Python` |
+| 200 | **3411. Maximum Subarray With Equal Products** | [3411. Maximum Subarray With Equal Products.py](3411.%20Maximum%20Subarray%20With%20Equal%20Products.py) | `🐍 Python` |
+| 201 | **3414. Maximum Score of Non-overlapping Intervals** | [3414. Maximum Score of Non-overlapping Intervals.py](3414.%20Maximum%20Score%20of%20Non-overlapping%20Intervals.py) | `🐍 Python` |
+| 202 | **3418. Maximum Amount of Money Robot Can Earn** | [3418. Maximum Amount of Money Robot Can Earn.py](3418.%20Maximum%20Amount%20of%20Money%20Robot%20Can%20Earn.py) | `🐍 Python` |
+| 203 | **3420. Count Non-Decreasing Subarrays After K Operations** | [3420. Count Non-Decreasing Subarrays After K Operations.py](3420.%20Count%20Non-Decreasing%20Subarrays%20After%20K%20Operations.py) | `🐍 Python` |
+| 204 | **3464. Maximize the Distance Between Points on a Square** | [3464. Maximize the Distance Between Points on a Square.py](3464.%20Maximize%20the%20Distance%20Between%20Points%20on%20a%20Square.py) | `🐍 Python` |
+| 205 | **3471. Find the Largest Almost Missing Integer** | [3471. Find the Largest Almost Missing Integer.py](3471.%20Find%20the%20Largest%20Almost%20Missing%20Integer.py) | `🐍 Python` |
+| 206 | **3474. Lexicographically Smallest Generated String** | [3474. Lexicographically Smallest Generated String.py](3474.%20Lexicographically%20Smallest%20Generated%20String.py) | `🐍 Python` |
+| 207 | **3483. Unique 3-Digit Even Numbers** | [3483. Unique 3-Digit Even Numbers.py](3483.%20Unique%203-Digit%20Even%20Numbers.py) | `🐍 Python` |
+| 208 | **3488. Closest Equal Element Queries** | [3488. Closest Equal Element Queries.py](3488.%20Closest%20Equal%20Element%20Queries.py) | `🐍 Python` |
+| 209 | **3498. Reverse Degree of a String** | [3498. Reverse Degree of a String.py](3498.%20Reverse%20Degree%20of%20a%20String.py) | `🐍 Python` |
+| 210 | **3499. Maximize Active Section with Trade I** | [3499. Maximize Active Section with Trade I.py](3499.%20Maximize%20Active%20Section%20with%20Trade%20I.py) | `🐍 Python` |
+| 211 | **3501. Maximize Active Section with Trade II** | [3501. Maximize Active Section with Trade II.py](3501.%20Maximize%20Active%20Section%20with%20Trade%20II.py) | `🐍 Python` |
+| 212 | **3505. Minimum Operations to Make Elements Within K Subarrays Equal** | [3505. Minimum Operations to Make Elements Within K Subarrays Equal.py](3505.%20Minimum%20Operations%20to%20Make%20Elements%20Within%20K%20Subarrays%20Equal.py) | `🐍 Python` |
+| 213 | **3513. Number of Unique XOR Triplets I** | [3513. Number of Unique XOR Triplets I.py](3513.%20Number%20of%20Unique%20XOR%20Triplets%20I.py) | `🐍 Python` |
+| 214 | **3514. Number of Unique XOR Triplets II** | [3514. Number of Unique XOR Triplets II.py](3514.%20Number%20of%20Unique%20XOR%20Triplets%20II.py) | `🐍 Python` |
+| 215 | **3517. Smallest Palindromic Rearrangement I** | [3517. Smallest Palindromic Rearrangement I.py](3517.%20Smallest%20Palindromic%20Rearrangement%20I.py) | `🐍 Python` |
+| 216 | **3518. Smallest Palindromic Rearrangement II** | [3518. Smallest Palindromic Rearrangement II.py](3518.%20Smallest%20Palindromic%20Rearrangement%20II.py) | `🐍 Python` |
+| 217 | **3524. Find X Value of Array I** | [3524. Find X Value of Array I.py](3524.%20Find%20X%20Value%20of%20Array%20I.py) | `🐍 Python` |
+| 218 | **3525. Find X Value of Array II** | [3525. Find X Value of Array II.py](3525.%20Find%20X%20Value%20of%20Array%20II.py) | `🐍 Python` |
+| 219 | **3532. Path Existence Queries in a Graph I** | [3532. Path Existence Queries in a Graph I.py](3532.%20Path%20Existence%20Queries%20in%20a%20Graph%20I.py) | `🐍 Python` |
+| 220 | **3534. Path Existence Queries in a Graph II** | [3534. Path Existence Queries in a Graph II.py](3534.%20Path%20Existence%20Queries%20in%20a%20Graph%20II.py) | `🐍 Python` |
+| 221 | **3536. Maximum Product of Two Digits** | [3536. Maximum Product of Two Digits.py](3536.%20Maximum%20Product%20of%20Two%20Digits.py) | `🐍 Python` |
+| 222 | **3542. Minimum Operations to Convert All Elements to Zero** | [3542. Minimum Operations to Convert All Elements to Zero.py](3542.%20Minimum%20Operations%20to%20Convert%20All%20Elements%20to%20Zero.py) | `🐍 Python` |
+| 223 | **3546. Equal Sum Grid Partition I** | [3546. Equal Sum Grid Partition I.py](3546.%20Equal%20Sum%20Grid%20Partition%20I.py) | `🐍 Python` |
+| 224 | **3548. Equal Sum Grid Partition II** | [3548. Equal Sum Grid Partition II.py](3548.%20Equal%20Sum%20Grid%20Partition%20II.py) | `🐍 Python` |
+| 225 | **3550. Smallest Index With Digit Sum Equal to Index** | [3550. Smallest Index With Digit Sum Equal to Index.py](3550.%20Smallest%20Index%20With%20Digit%20Sum%20Equal%20to%20Index.py) | `🐍 Python` |
+| 226 | **3551. Minimum Swaps to Sort by Digit Sum** | [3551. Minimum Swaps to Sort by Digit Sum.py](3551.%20Minimum%20Swaps%20to%20Sort%20by%20Digit%20Sum.py) | `🐍 Python` |
+| 227 | **3558. Number of Ways to Assign Edge Weights I** | [3558. Number of Ways to Assign Edge Weights I.py](3558.%20Number%20of%20Ways%20to%20Assign%20Edge%20Weights%20I.py) | `🐍 Python` |
+| 228 | **3559. Number of Ways to Assign Edge Weights II** | [3559. Number of Ways to Assign Edge Weights II.py](3559.%20Number%20of%20Ways%20to%20Assign%20Edge%20Weights%20II.py) | `🐍 Python` |
+| 229 | **3561. Resulting String After Adjacent Removals** | [3561. Resulting String After Adjacent Removals.py](3561.%20Resulting%20String%20After%20Adjacent%20Removals.py) | `🐍 Python` |
+| 230 | **3567. Minimum Absolute Difference in Sliding Submatrix** | [3567. Minimum Absolute Difference in Sliding Submatrix.py](3567.%20Minimum%20Absolute%20Difference%20in%20Sliding%20Submatrix.py) | `🐍 Python` |
+| 231 | **3568. Minimum Moves to Clean the Classroom** | [3568. Minimum Moves to Clean the Classroom.py](3568.%20Minimum%20Moves%20to%20Clean%20the%20Classroom.py) | `🐍 Python` |
+| 232 | **3600. Maximize Spanning Tree Stability with Upgrades** | [3600. Maximize Spanning Tree Stability with Upgrades.py](3600.%20Maximize%20Spanning%20Tree%20Stability%20with%20Upgrades.py) | `🐍 Python` |
+| 233 | **3607. Power Grid Maintenance** | [3607. Power Grid Maintenance.py](3607.%20Power%20Grid%20Maintenance.py) | `🐍 Python` |
+| 234 | **3612. Process String with Special Operations I** | [3612. Process String with Special Operations I.py](3612.%20Process%20String%20with%20Special%20Operations%20I.py) | `🐍 Python` |
+| 235 | **3614. Process String with Special Operations II** | [3614. Process String with Special Operations II.py](3614.%20Process%20String%20with%20Special%20Operations%20II.py) | `🐍 Python` |
+| 236 | **3619. Count Islands With Total Value Divisible by K** | [3619. Count Islands With Total Value Divisible by K.py](3619.%20Count%20Islands%20With%20Total%20Value%20Divisible%20by%20K.py) | `🐍 Python` |
+| 237 | **3620. Network Recovery Pathways** | [3620. Network Recovery Pathways.py](3620.%20Network%20Recovery%20Pathways.py) | `🐍 Python` |
+| 238 | **3622. Check Divisibility by Digit Sum and Product** | [3622. Check Divisibility by Digit Sum and Product.py](3622.%20Check%20Divisibility%20by%20Digit%20Sum%20and%20Product.py) | `🐍 Python` |
+| 239 | **3629. Minimum Jumps to Reach End via Prime Teleportation** | [3629. Minimum Jumps to Reach End via Prime Teleportation.py](3629.%20Minimum%20Jumps%20to%20Reach%20End%20via%20Prime%20Teleportation.py) | `🐍 Python` |
+| 240 | **3633. Earliest Finish Time for Land and Water Rides I** | [3633. Earliest Finish Time for Land and Water Rides I.py](3633.%20Earliest%20Finish%20Time%20for%20Land%20and%20Water%20Rides%20I.py) | `🐍 Python` |
+| 241 | **3635. Earliest Finish Time for Land and Water Rides II** | [3635. Earliest Finish Time for Land and Water Rides II.py](3635.%20Earliest%20Finish%20Time%20for%20Land%20and%20Water%20Rides%20II.py) | `🐍 Python` |
+| 242 | **3643. Flip Square Submatrix Vertically** | [3643. Flip Square Submatrix Vertically.py](3643.%20Flip%20Square%20Submatrix%20Vertically.py) | `🐍 Python` |
+| 243 | **3644. Maximum K to Sort a Permutation** | [3644. Maximum K to Sort a Permutation.py](3644.%20Maximum%20K%20to%20Sort%20a%20Permutation.py) | `🐍 Python` |
+| 244 | **3653. XOR After Range Multiplication Queries I** | [3653. XOR After Range Multiplication Queries I.py](3653.%20XOR%20After%20Range%20Multiplication%20Queries%20I.py) | `🐍 Python` |
+| 245 | **3655. XOR After Range Multiplication Queries II** | [3655. XOR After Range Multiplication Queries II.py](3655.%20XOR%20After%20Range%20Multiplication%20Queries%20II.py) | `🐍 Python` |
+| 246 | **3658. GCD of Odd and Even Sums** | [3658. GCD of Odd and Even Sums.py](3658.%20GCD%20of%20Odd%20and%20Even%20Sums.py) | `🐍 Python` |
+| 247 | **3660. Jump Game IX** | [3660. Jump Game IX.py](3660.%20Jump%20Game%20IX.py) | `🐍 Python` |
+| 248 | **3661. Maximum Walls Destroyed by Robots** | [3661. Maximum Walls Destroyed by Robots.py](3661.%20Maximum%20Walls%20Destroyed%20by%20Robots.py) | `🐍 Python` |
+| 249 | **3665. Twisted Mirror Path Count** | [3665. Twisted Mirror Path Count.py](3665.%20Twisted%20Mirror%20Path%20Count.py) | `🐍 Python` |
+| 250 | **3689. Maximum Total Subarray Value I** | [3689. Maximum Total Subarray Value I.py](3689.%20Maximum%20Total%20Subarray%20Value%20I.py) | `🐍 Python` |
+| 251 | **3691. Maximum Total Subarray Value II** | [3691. Maximum Total Subarray Value II.py](3691.%20Maximum%20Total%20Subarray%20Value%20II.py) | `🐍 Python` |
+| 252 | **3693. Climbing Stairs II** | [3693. Climbing Stairs II.py](3693.%20Climbing%20Stairs%20II.py) | `🐍 Python` |
+| 253 | **3699. Number of ZigZag Arrays I** | [3699. Number of ZigZag Arrays I.py](3699.%20Number%20of%20ZigZag%20Arrays%20I.py) | `🐍 Python` |
+| 254 | **3700. Number of ZigZag Arrays II** | [3700. Number of ZigZag Arrays II.py](3700.%20Number%20of%20ZigZag%20Arrays%20II.py) | `🐍 Python` |
+| 255 | **3702. Longest Subsequence With Non-Zero Bitwise XOR** | [3702. Longest Subsequence With Non-Zero Bitwise XOR.py](3702.%20Longest%20Subsequence%20With%20Non-Zero%20Bitwise%20XOR.py) | `🐍 Python` |
+| 256 | **3718. Smallest Missing Multiple of K** | [3718. Smallest Missing Multiple of K.py](3718.%20Smallest%20Missing%20Multiple%20of%20K.py) | `🐍 Python` |
+| 257 | **3720. Lexicographically Smallest Permutation Greater Than Target** | [3720. Lexicographically Smallest Permutation Greater Than Target.py](3720.%20Lexicographically%20Smallest%20Permutation%20Greater%20Than%20Target.py) | `🐍 Python` |
+| 258 | **3723. Maximize Sum of Squares of Digits** | [3723. Maximize Sum of Squares of Digits.py](3723.%20Maximize%20Sum%20of%20Squares%20of%20Digits.py) | `🐍 Python` |
+| 259 | **3727. Maximum Alternating Sum of Squares** | [3727. Maximum Alternating Sum of Squares.py](3727.%20Maximum%20Alternating%20Sum%20of%20Squares.py) | `🐍 Python` |
+| 260 | **3731. Find Missing Elements** | [3731. Find Missing Elements.py](3731.%20Find%20Missing%20Elements.py) | `🐍 Python` |
+| 261 | **3734. Lexicographically Smallest Palindromic Permutation Greater Than Target** | [3734. Lexicographically Smallest Palindromic Permutation Greater Than Target.py](3734.%20Lexicographically%20Smallest%20Palindromic%20Permutation%20Greater%20Than%20Target.py) | `🐍 Python` |
+| 262 | **3736. Minimum Moves to Equal Array Elements III** | [3736. Minimum Moves to Equal Array Elements III.py](3736.%20Minimum%20Moves%20to%20Equal%20Array%20Elements%20III.py) | `🐍 Python` |
+| 263 | **3737. Count Subarrays With Majority Element I** | [3737. Count Subarrays With Majority Element I.py](3737.%20Count%20Subarrays%20With%20Majority%20Element%20I.py) | `🐍 Python` |
+| 264 | **3739. Count Subarrays With Majority Element II** | [3739. Count Subarrays With Majority Element II.py](3739.%20Count%20Subarrays%20With%20Majority%20Element%20II.py) | `🐍 Python` |
+| 265 | **3740. Minimum Distance Between Three Equal Elements I** | [3740. Minimum Distance Between Three Equal Elements I.py](3740.%20Minimum%20Distance%20Between%20Three%20Equal%20Elements%20I.py) | `🐍 Python` |
+| 266 | **3741. Minimum Distance Between Three Equal Elements II** | [3741. Minimum Distance Between Three Equal Elements II.py](3741.%20Minimum%20Distance%20Between%20Three%20Equal%20Elements%20II.py) | `🐍 Python` |
+| 267 | **3742. Maximum Path Score in a Grid** | [3742. Maximum Path Score in a Grid.py](3742.%20Maximum%20Path%20Score%20in%20a%20Grid.py) | `🐍 Python` |
+| 268 | **3751. Total Waviness of Numbers in Range I** | [3751. Total Waviness of Numbers in Range I.py](3751.%20Total%20Waviness%20of%20Numbers%20in%20Range%20I.py) | `🐍 Python` |
+| 269 | **3753. Total Waviness of Numbers in Range II** | [3753. Total Waviness of Numbers in Range II.py](3753.%20Total%20Waviness%20of%20Numbers%20in%20Range%20II.py) | `🐍 Python` |
+| 270 | **3754. Concatenate Non-Zero Digits and Multiply by Sum I** | [3754. Concatenate Non-Zero Digits and Multiply by Sum I.py](3754.%20Concatenate%20Non-Zero%20Digits%20and%20Multiply%20by%20Sum%20I.py) | `🐍 Python` |
+| 271 | **3756. Concatenate Non-Zero Digits and Multiply by Sum II** | [3756. Concatenate Non-Zero Digits and Multiply by Sum II.py](3756.%20Concatenate%20Non-Zero%20Digits%20and%20Multiply%20by%20Sum%20II.py) | `🐍 Python` |
+| 272 | **3761. Minimum Absolute Distance Between Mirror Pairs** | [3761. Minimum Absolute Distance Between Mirror Pairs.py](3761.%20Minimum%20Absolute%20Distance%20Between%20Mirror%20Pairs.py) | `🐍 Python` |
+| 273 | **3783. Mirror Distance of an Integer** | [3783. Mirror Distance of an Integer.py](3783.%20Mirror%20Distance%20of%20an%20Integer.py) | `🐍 Python` |
+| 274 | **3789. Minimum Cost to Acquire Required Items** | [3789. Minimum Cost to Acquire Required Items.py](3789.%20Minimum%20Cost%20to%20Acquire%20Required%20Items.py) | `🐍 Python` |
+| 275 | **3838. Weighted Word Mapping** | [3838. Weighted Word Mapping.py](3838.%20Weighted%20Word%20Mapping.py) | `🐍 Python` |
+| 276 | **3841. Palindromic Path Queries in a Tree** | [3841. Palindromic Path Queries in a Tree.py](3841.%20Palindromic%20Path%20Queries%20in%20a%20Tree.py) | `🐍 Python` |
+| 277 | **3863. Minimum Operations to Sort a String** | [3863. Minimum Operations to Sort a String.py](3863.%20Minimum%20Operations%20to%20Sort%20a%20String.py) | `🐍 Python` |
+| 278 | **3867. Sum of GCD of Formed Pairs** | [3867. Sum of GCD of Formed Pairs.py](3867.%20Sum%20of%20GCD%20of%20Formed%20Pairs.py) | `🐍 Python` |
+| 279 | **3870. Count Commas in Range** | [3870. Count Commas in Range.py](3870.%20Count%20Commas%20in%20Range.py) | `🐍 Python` |
+| 280 | **3871. Count Commas in Range II** | [3871. Count Commas in Range II.py](3871.%20Count%20Commas%20in%20Range%20II.py) | `🐍 Python` |
+| 281 | **3875. Construct Uniform Parity Array I** | [3875. Construct Uniform Parity Array I.py](3875.%20Construct%20Uniform%20Parity%20Array%20I.py) | `🐍 Python` |
+| 282 | **3876. Construct Uniform Parity Array II** | [3876. Construct Uniform Parity Array II.py](3876.%20Construct%20Uniform%20Parity%20Array%20II.py) | `🐍 Python` |
+| 283 | **3882. Minimum XOR Path in a Grid** | [3882. Minimum XOR Path in a Grid.py](3882.%20Minimum%20XOR%20Path%20in%20a%20Grid.py) | `🐍 Python` |
+| 284 | **3884. First Matching Character From Both Ends** | [3884. First Matching Character From Both Ends.py](3884.%20First%20Matching%20Character%20From%20Both%20Ends.py) | `🐍 Python` |
+| 285 | **3886. Sum of Sortable Integers** | [3886. Sum of Sortable Integers.cpp](3886.%20Sum%20of%20Sortable%20Integers.cpp) | `💠 C++` |
+| 286 | **3903. Smallest Stable Index I** | [3903. Smallest Stable Index I.py](3903.%20Smallest%20Stable%20Index%20I.py) | `🐍 Python` |
+| 287 | **3904. Smallest Stable Index II** | [3904. Smallest Stable Index II.py](3904.%20Smallest%20Stable%20Index%20II.py) | `🐍 Python` |
+| 288 | **3934. Smallest Unique Subarray** | [3934. Smallest Unique Subarray.py](3934.%20Smallest%20Unique%20Subarray.py) | `🐍 Python` |
+| 289 | **3942. Minimum Operations to Sort a Permutation** | [3942. Minimum Operations to Sort a Permutation.py](3942.%20Minimum%20Operations%20to%20Sort%20a%20Permutation.py) | `🐍 Python` |
+| 290 | **3946. Maximum Number of Items From Sale I** | [3946. Maximum Number of Items From Sale I.py](3946.%20Maximum%20Number%20of%20Items%20From%20Sale%20I.py) | `🐍 Python` |
+| 291 | **3947. Maximum Number of Items From Sale II** | [3947. Maximum Number of Items From Sale II.py](3947.%20Maximum%20Number%20of%20Items%20From%20Sale%20II.py) | `🐍 Python` |
+| 292 | **3963. Create Grid With Exactly One Path** | [3963. Create Grid With Exactly One Path.py](3963.%20Create%20Grid%20With%20Exactly%20One%20Path.py) | `🐍 Python` |
+| 293 | **3970. Shortest Path With At Most K Consecutive Identical Characters** | [3970. Shortest Path With At Most K Consecutive Identical Characters.py](3970.%20Shortest%20Path%20With%20At%20Most%20K%20Consecutive%20Identical%20Characters.py) | `🐍 Python` |
 
 </details>
 
@@ -448,7 +449,7 @@ Distributed under the **MIT License**. See the [LICENSE](LICENSE) file for open-
 <!-- FOOTER BANNER -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0:0f172a,30:18181b,50:2d1b06,70:18181b,100:0f172a&height=120&section=footer" width="100%" alt="Footer Banner" />
 
-**Crafted with 💖 & relentless curiosity &bull; Last updated:** December 6, 2026 🗓️
+**Crafted with 💖 & relentless curiosity &bull; Last updated:** December 7, 2026 🗓️
 
 [![Back to Top](https://img.shields.io/badge/-%E2%AC%86%EF%B8%8F%20Back%20to%20Top-1e1b4b?style=for-the-badge)](#top)
 
