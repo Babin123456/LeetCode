@@ -19,7 +19,8 @@ class Solution:
         if pref[n] < m:
             return True
 
-        suff = [-1] * n
+        suff = [-1] * (n + 1)
+        suff[n] = m
         t_idx = m - 1
         for i in range(n - 1, -1, -1):
             while t_idx >= 0 and t[t_idx] != s[i]:
@@ -31,9 +32,7 @@ class Solution:
                 break
 
         for i in range(n):
-            left_bound = pref[i]
-            right_bound = suff[i] if i + 1 < n else m
-            if left_bound + 1 < right_bound:
+            if pref[i] < m and suff[i + 1] != -1 and pref[i] + 1 < suff[i + 1]:
                 return True
 
         return False
