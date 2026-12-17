@@ -9,13 +9,13 @@
 
 <!-- TYPING ANIMATION -->
 <a href="https://github.com/Babin123456/LeetCode">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=FFA116&center=true&vCenter=true&width=650&height=45&lines=301%2B+Optimized+LeetCode+Solutions+%F0%9F%9A%80;Python+3.13+%26+C%2B%2B17+Implementations+%E2%9C%A8;DP+%E2%80%A2+Graphs+%E2%80%A2+Trees+%E2%80%A2+Bit+Manipulation;Clean%2C+Modular+%26+High-Performance+Code" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=FFA116&center=true&vCenter=true&width=650&height=45&lines=302%2B+Optimized+LeetCode+Solutions+%F0%9F%9A%80;Python+3.13+%26+C%2B%2B17+Implementations+%E2%9C%A8;DP+%E2%80%A2+Graphs+%E2%80%A2+Trees+%E2%80%A2+Bit+Manipulation;Clean%2C+Modular+%26+High-Performance+Code" alt="Typing SVG" />
 </a>
 
 <br /><br />
 
 <!-- SHIELD BADGES -->
-[![LeetCode Solved](https://img.shields.io/badge/LeetCode_Solved-301_Problems-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/)
+[![LeetCode Solved](https://img.shields.io/badge/LeetCode_Solved-302_Problems-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/)
 [![Python](https://img.shields.io/badge/Python-3.13.9-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![C++](https://img.shields.io/badge/C%2B%2B-17-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)](https://isocpp.org/)
 [![Repo Status](https://img.shields.io/badge/Status-Active_Daily_Practice-00C853?style=for-the-badge&logo=githubactions&logoColor=white)](#overview)
@@ -46,7 +46,7 @@ vault_profile = {
     "languages"   : ["Python 3.13.9", "C++17"],
     "standards"   : ["Optimal Time & Space Complexity", "PEP8 Compliant", "Modular"],
     "core_domains": ["Dynamic Programming", "Graph Theory", "Trees", "Game Theory", "Data Structures"],
-    "status"      : "301+ Problems Solved & Actively Growing 🚀"
+    "status"      : "302+ Problems Solved & Actively Growing 🚀"
 }
 
 def solve_challenge():
@@ -69,8 +69,8 @@ def solve_challenge():
 
 | Metric | Details | Badge |
 | :--- | :---: | :---: |
-| 🧩 **Total Solutions** | **301 Problems** | ![Solved](https://img.shields.io/badge/Total_Solved-301-00E676?style=flat-square&logo=leetcode&logoColor=white) |
-| 🐍 **Python Solutions** | **297 Files** | ![Python](https://img.shields.io/badge/Python-297-38BDF8?style=flat-square&logo=python&logoColor=white) |
+| 🧩 **Total Solutions** | **302 Problems** | ![Solved](https://img.shields.io/badge/Total_Solved-302-00E676?style=flat-square&logo=leetcode&logoColor=white) |
+| 🐍 **Python Solutions** | **298 Files** | ![Python](https://img.shields.io/badge/Python-298-38BDF8?style=flat-square&logo=python&logoColor=white) |
 | 💠 **C++ Solutions** | **4 Files** | ![C++](https://img.shields.io/badge/C%2B%2B-4-A78BFA?style=flat-square&logo=c%2B%2B&logoColor=white) |
 | 📈 **Consistency** | **Active & Growing** | ![Streak](https://img.shields.io/badge/Practice-Daily-FF6D00?style=flat-square&logo=target&logoColor=white) |
 
@@ -112,7 +112,7 @@ def solve_challenge():
 ## 📋 Problem Index
 
 <details open>
-<summary><b>📜 Click to Collapse / Expand Full Problem Archive (301 Solved Problems)</b></summary>
+<summary><b>📜 Click to Collapse / Expand Full Problem Archive (302 Solved Problems)</b></summary>
 
 <br />
 
@@ -388,37 +388,38 @@ def solve_challenge():
 | 268 | **3734. Lexicographically Smallest Palindromic Permutation Greater Than Target** | [3734. Lexicographically Smallest Palindromic Permutation Greater Than Target.py](3734.%20Lexicographically%20Smallest%20Palindromic%20Permutation%20Greater%20Than%20Target.py) | `🐍 Python` |
 | 269 | **3736. Minimum Moves to Equal Array Elements III** | [3736. Minimum Moves to Equal Array Elements III.py](3736.%20Minimum%20Moves%20to%20Equal%20Array%20Elements%20III.py) | `🐍 Python` |
 | 270 | **3737. Count Subarrays With Majority Element I** | [3737. Count Subarrays With Majority Element I.py](3737.%20Count%20Subarrays%20With%20Majority%20Element%20I.py) | `🐍 Python` |
-| 271 | **3739. Count Subarrays With Majority Element II** | [3739. Count Subarrays With Majority Element II.py](3739.%20Count%20Subarrays%20With%20Majority%20Element%20II.py) | `🐍 Python` |
-| 272 | **3740. Minimum Distance Between Three Equal Elements I** | [3740. Minimum Distance Between Three Equal Elements I.py](3740.%20Minimum%20Distance%20Between%20Three%20Equal%20Elements%20I.py) | `🐍 Python` |
-| 273 | **3741. Minimum Distance Between Three Equal Elements II** | [3741. Minimum Distance Between Three Equal Elements II.py](3741.%20Minimum%20Distance%20Between%20Three%20Equal%20Elements%20II.py) | `🐍 Python` |
-| 274 | **3742. Maximum Path Score in a Grid** | [3742. Maximum Path Score in a Grid.py](3742.%20Maximum%20Path%20Score%20in%20a%20Grid.py) | `🐍 Python` |
-| 275 | **3751. Total Waviness of Numbers in Range I** | [3751. Total Waviness of Numbers in Range I.py](3751.%20Total%20Waviness%20of%20Numbers%20in%20Range%20I.py) | `🐍 Python` |
-| 276 | **3753. Total Waviness of Numbers in Range II** | [3753. Total Waviness of Numbers in Range II.py](3753.%20Total%20Waviness%20of%20Numbers%20in%20Range%20II.py) | `🐍 Python` |
-| 277 | **3754. Concatenate Non-Zero Digits and Multiply by Sum I** | [3754. Concatenate Non-Zero Digits and Multiply by Sum I.py](3754.%20Concatenate%20Non-Zero%20Digits%20and%20Multiply%20by%20Sum%20I.py) | `🐍 Python` |
-| 278 | **3756. Concatenate Non-Zero Digits and Multiply by Sum II** | [3756. Concatenate Non-Zero Digits and Multiply by Sum II.py](3756.%20Concatenate%20Non-Zero%20Digits%20and%20Multiply%20by%20Sum%20II.py) | `🐍 Python` |
-| 279 | **3761. Minimum Absolute Distance Between Mirror Pairs** | [3761. Minimum Absolute Distance Between Mirror Pairs.py](3761.%20Minimum%20Absolute%20Distance%20Between%20Mirror%20Pairs.py) | `🐍 Python` |
-| 280 | **3783. Mirror Distance of an Integer** | [3783. Mirror Distance of an Integer.py](3783.%20Mirror%20Distance%20of%20an%20Integer.py) | `🐍 Python` |
-| 281 | **3789. Minimum Cost to Acquire Required Items** | [3789. Minimum Cost to Acquire Required Items.py](3789.%20Minimum%20Cost%20to%20Acquire%20Required%20Items.py) | `🐍 Python` |
-| 282 | **3838. Weighted Word Mapping** | [3838. Weighted Word Mapping.py](3838.%20Weighted%20Word%20Mapping.py) | `🐍 Python` |
-| 283 | **3841. Palindromic Path Queries in a Tree** | [3841. Palindromic Path Queries in a Tree.py](3841.%20Palindromic%20Path%20Queries%20in%20a%20Tree.py) | `🐍 Python` |
-| 284 | **3863. Minimum Operations to Sort a String** | [3863. Minimum Operations to Sort a String.py](3863.%20Minimum%20Operations%20to%20Sort%20a%20String.py) | `🐍 Python` |
-| 285 | **3867. Sum of GCD of Formed Pairs** | [3867. Sum of GCD of Formed Pairs.py](3867.%20Sum%20of%20GCD%20of%20Formed%20Pairs.py) | `🐍 Python` |
-| 286 | **3870. Count Commas in Range** | [3870. Count Commas in Range.py](3870.%20Count%20Commas%20in%20Range.py) | `🐍 Python` |
-| 287 | **3871. Count Commas in Range II** | [3871. Count Commas in Range II.py](3871.%20Count%20Commas%20in%20Range%20II.py) | `🐍 Python` |
-| 288 | **3875. Construct Uniform Parity Array I** | [3875. Construct Uniform Parity Array I.py](3875.%20Construct%20Uniform%20Parity%20Array%20I.py) | `🐍 Python` |
-| 289 | **3876. Construct Uniform Parity Array II** | [3876. Construct Uniform Parity Array II.py](3876.%20Construct%20Uniform%20Parity%20Array%20II.py) | `🐍 Python` |
-| 290 | **3882. Minimum XOR Path in a Grid** | [3882. Minimum XOR Path in a Grid.py](3882.%20Minimum%20XOR%20Path%20in%20a%20Grid.py) | `🐍 Python` |
-| 291 | **3884. First Matching Character From Both Ends** | [3884. First Matching Character From Both Ends.py](3884.%20First%20Matching%20Character%20From%20Both%20Ends.py) | `🐍 Python` |
-| 292 | **3886. Sum of Sortable Integers** | [3886. Sum of Sortable Integers.cpp](3886.%20Sum%20of%20Sortable%20Integers.cpp) | `💠 C++` |
-| 293 | **3903. Smallest Stable Index I** | [3903. Smallest Stable Index I.py](3903.%20Smallest%20Stable%20Index%20I.py) | `🐍 Python` |
-| 294 | **3904. Smallest Stable Index II** | [3904. Smallest Stable Index II.py](3904.%20Smallest%20Stable%20Index%20II.py) | `🐍 Python` |
-| 295 | **3934. Smallest Unique Subarray** | [3934. Smallest Unique Subarray.py](3934.%20Smallest%20Unique%20Subarray.py) | `🐍 Python` |
-| 296 | **3942. Minimum Operations to Sort a Permutation** | [3942. Minimum Operations to Sort a Permutation.py](3942.%20Minimum%20Operations%20to%20Sort%20a%20Permutation.py) | `🐍 Python` |
-| 297 | **3946. Maximum Number of Items From Sale I** | [3946. Maximum Number of Items From Sale I.py](3946.%20Maximum%20Number%20of%20Items%20From%20Sale%20I.py) | `🐍 Python` |
-| 298 | **3947. Maximum Number of Items From Sale II** | [3947. Maximum Number of Items From Sale II.py](3947.%20Maximum%20Number%20of%20Items%20From%20Sale%20II.py) | `🐍 Python` |
-| 299 | **3963. Create Grid With Exactly One Path** | [3963. Create Grid With Exactly One Path.py](3963.%20Create%20Grid%20With%20Exactly%20One%20Path.py) | `🐍 Python` |
-| 300 | **3970. Shortest Path With At Most K Consecutive Identical Characters** | [3970. Shortest Path With At Most K Consecutive Identical Characters.py](3970.%20Shortest%20Path%20With%20At%20Most%20K%20Consecutive%20Identical%20Characters.py) | `🐍 Python` |
-| 301 | **3983. Subsequence After One Replacement** | [3983. Subsequence After One Replacement.py](3983.%20Subsequence%20After%20One%20Replacement.py) | `🐍 Python` |
+| 271 | **3738. Longest Non-Decreasing Subarray After Replacing at Most One Element** | [3738. Longest Non-Decreasing Subarray After Replacing at Most One Element.py](3738.%20Longest%20Non-Decreasing%20Subarray%20After%20Replacing%20at%20Most%20One%20Element.py) | `🐍 Python` |
+| 272 | **3739. Count Subarrays With Majority Element II** | [3739. Count Subarrays With Majority Element II.py](3739.%20Count%20Subarrays%20With%20Majority%20Element%20II.py) | `🐍 Python` |
+| 273 | **3740. Minimum Distance Between Three Equal Elements I** | [3740. Minimum Distance Between Three Equal Elements I.py](3740.%20Minimum%20Distance%20Between%20Three%20Equal%20Elements%20I.py) | `🐍 Python` |
+| 274 | **3741. Minimum Distance Between Three Equal Elements II** | [3741. Minimum Distance Between Three Equal Elements II.py](3741.%20Minimum%20Distance%20Between%20Three%20Equal%20Elements%20II.py) | `🐍 Python` |
+| 275 | **3742. Maximum Path Score in a Grid** | [3742. Maximum Path Score in a Grid.py](3742.%20Maximum%20Path%20Score%20in%20a%20Grid.py) | `🐍 Python` |
+| 276 | **3751. Total Waviness of Numbers in Range I** | [3751. Total Waviness of Numbers in Range I.py](3751.%20Total%20Waviness%20of%20Numbers%20in%20Range%20I.py) | `🐍 Python` |
+| 277 | **3753. Total Waviness of Numbers in Range II** | [3753. Total Waviness of Numbers in Range II.py](3753.%20Total%20Waviness%20of%20Numbers%20in%20Range%20II.py) | `🐍 Python` |
+| 278 | **3754. Concatenate Non-Zero Digits and Multiply by Sum I** | [3754. Concatenate Non-Zero Digits and Multiply by Sum I.py](3754.%20Concatenate%20Non-Zero%20Digits%20and%20Multiply%20by%20Sum%20I.py) | `🐍 Python` |
+| 279 | **3756. Concatenate Non-Zero Digits and Multiply by Sum II** | [3756. Concatenate Non-Zero Digits and Multiply by Sum II.py](3756.%20Concatenate%20Non-Zero%20Digits%20and%20Multiply%20by%20Sum%20II.py) | `🐍 Python` |
+| 280 | **3761. Minimum Absolute Distance Between Mirror Pairs** | [3761. Minimum Absolute Distance Between Mirror Pairs.py](3761.%20Minimum%20Absolute%20Distance%20Between%20Mirror%20Pairs.py) | `🐍 Python` |
+| 281 | **3783. Mirror Distance of an Integer** | [3783. Mirror Distance of an Integer.py](3783.%20Mirror%20Distance%20of%20an%20Integer.py) | `🐍 Python` |
+| 282 | **3789. Minimum Cost to Acquire Required Items** | [3789. Minimum Cost to Acquire Required Items.py](3789.%20Minimum%20Cost%20to%20Acquire%20Required%20Items.py) | `🐍 Python` |
+| 283 | **3838. Weighted Word Mapping** | [3838. Weighted Word Mapping.py](3838.%20Weighted%20Word%20Mapping.py) | `🐍 Python` |
+| 284 | **3841. Palindromic Path Queries in a Tree** | [3841. Palindromic Path Queries in a Tree.py](3841.%20Palindromic%20Path%20Queries%20in%20a%20Tree.py) | `🐍 Python` |
+| 285 | **3863. Minimum Operations to Sort a String** | [3863. Minimum Operations to Sort a String.py](3863.%20Minimum%20Operations%20to%20Sort%20a%20String.py) | `🐍 Python` |
+| 286 | **3867. Sum of GCD of Formed Pairs** | [3867. Sum of GCD of Formed Pairs.py](3867.%20Sum%20of%20GCD%20of%20Formed%20Pairs.py) | `🐍 Python` |
+| 287 | **3870. Count Commas in Range** | [3870. Count Commas in Range.py](3870.%20Count%20Commas%20in%20Range.py) | `🐍 Python` |
+| 288 | **3871. Count Commas in Range II** | [3871. Count Commas in Range II.py](3871.%20Count%20Commas%20in%20Range%20II.py) | `🐍 Python` |
+| 289 | **3875. Construct Uniform Parity Array I** | [3875. Construct Uniform Parity Array I.py](3875.%20Construct%20Uniform%20Parity%20Array%20I.py) | `🐍 Python` |
+| 290 | **3876. Construct Uniform Parity Array II** | [3876. Construct Uniform Parity Array II.py](3876.%20Construct%20Uniform%20Parity%20Array%20II.py) | `🐍 Python` |
+| 291 | **3882. Minimum XOR Path in a Grid** | [3882. Minimum XOR Path in a Grid.py](3882.%20Minimum%20XOR%20Path%20in%20a%20Grid.py) | `🐍 Python` |
+| 292 | **3884. First Matching Character From Both Ends** | [3884. First Matching Character From Both Ends.py](3884.%20First%20Matching%20Character%20From%20Both%20Ends.py) | `🐍 Python` |
+| 293 | **3886. Sum of Sortable Integers** | [3886. Sum of Sortable Integers.cpp](3886.%20Sum%20of%20Sortable%20Integers.cpp) | `💠 C++` |
+| 294 | **3903. Smallest Stable Index I** | [3903. Smallest Stable Index I.py](3903.%20Smallest%20Stable%20Index%20I.py) | `🐍 Python` |
+| 295 | **3904. Smallest Stable Index II** | [3904. Smallest Stable Index II.py](3904.%20Smallest%20Stable%20Index%20II.py) | `🐍 Python` |
+| 296 | **3934. Smallest Unique Subarray** | [3934. Smallest Unique Subarray.py](3934.%20Smallest%20Unique%20Subarray.py) | `🐍 Python` |
+| 297 | **3942. Minimum Operations to Sort a Permutation** | [3942. Minimum Operations to Sort a Permutation.py](3942.%20Minimum%20Operations%20to%20Sort%20a%20Permutation.py) | `🐍 Python` |
+| 298 | **3946. Maximum Number of Items From Sale I** | [3946. Maximum Number of Items From Sale I.py](3946.%20Maximum%20Number%20of%20Items%20From%20Sale%20I.py) | `🐍 Python` |
+| 299 | **3947. Maximum Number of Items From Sale II** | [3947. Maximum Number of Items From Sale II.py](3947.%20Maximum%20Number%20of%20Items%20From%20Sale%20II.py) | `🐍 Python` |
+| 300 | **3963. Create Grid With Exactly One Path** | [3963. Create Grid With Exactly One Path.py](3963.%20Create%20Grid%20With%20Exactly%20One%20Path.py) | `🐍 Python` |
+| 301 | **3970. Shortest Path With At Most K Consecutive Identical Characters** | [3970. Shortest Path With At Most K Consecutive Identical Characters.py](3970.%20Shortest%20Path%20With%20At%20Most%20K%20Consecutive%20Identical%20Characters.py) | `🐍 Python` |
+| 302 | **3983. Subsequence After One Replacement** | [3983. Subsequence After One Replacement.py](3983.%20Subsequence%20After%20One%20Replacement.py) | `🐍 Python` |
 
 </details>
 
@@ -457,7 +458,7 @@ Distributed under the **MIT License**. See the [LICENSE](LICENSE) file for open-
 <!-- FOOTER BANNER -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0:0f172a,30:18181b,50:2d1b06,70:18181b,100:0f172a&height=120&section=footer" width="100%" alt="Footer Banner" />
 
-**Crafted with 💖 & relentless curiosity &bull; Last updated:** December 15, 2026 🗓️
+**Crafted with 💖 & relentless curiosity &bull; Last updated:** December 17, 2026 🗓️
 
 [![Back to Top](https://img.shields.io/badge/-%E2%AC%86%EF%B8%8F%20Back%20to%20Top-1e1b4b?style=for-the-badge)](#top)
 
